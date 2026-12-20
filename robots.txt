@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://soumiganguly.com/sitemap.xml
 Sitemap: https://soumiganguly.com/image-sitemap.xml

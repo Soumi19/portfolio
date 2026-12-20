@@ -1,18 +1,24 @@
 # Soumi Ganguly
 
-Technical writing, research documentation, data analytics, custom CRM and website development.
+Technical content writer, data analyst and web developer in Howrah, India.
 
-## Key pages
-- [Technical Content Writer, Data Analytics & Web Development](https://soumiganguly.com/)
-- [Technical Writing, Data Analytics, Web & CRM Services](https://soumiganguly.com/services/)
-- [Technical Writing Services & Documentation](https://soumiganguly.com/technical-writing/)
-- [Data Analytics, Python, AI & Machine Learning Services](https://soumiganguly.com/data-ai/)
-- [Website & Web Application Development Services](https://soumiganguly.com/web-development/)
-- [Custom CRM Development & Workflow Automation](https://soumiganguly.com/crm/)
-- [Digital Marketing Services & Campaign Analytics](https://soumiganguly.com/digital-marketing/)
-- [Technical Writing, AI & Data Science Articles](https://soumiganguly.com/articles/)
-- [Data Science, Websites & Software Projects](https://soumiganguly.com/projects/)
-- [Contact Soumi Ganguly for a Project](https://soumiganguly.com/contact/)
-
-## Contact
-WhatsApp: https://wa.me/919477304172
+- [Experience](https://soumiganguly.com/experience/)
+- [Education](https://soumiganguly.com/education/)
+- [About](https://soumiganguly.com/about/)
+- [Résumé](https://soumiganguly.com/resume/)
+- [Client reviews](https://soumiganguly.com/reviews/)
+- [Services](https://soumiganguly.com/services/)
+- [Projects](https://soumiganguly.com/projects/)
+- [Articles](https://soumiganguly.com/articles/)
+- [Technical writing](https://soumiganguly.com/writing/)
+- [Data & AI](https://soumiganguly.com/data-ai/)
+- [Web development](https://soumiganguly.com/web-development/)
+- [Custom CRM](https://soumiganguly.com/crm/)
+- [Digital marketing](https://soumiganguly.com/digital-marketing/)
+- [Social branding](https://soumiganguly.com/social-branding/)
+- [Academic research support](https://soumiganguly.com/academic-research-support/)
+- [Dissertation & thesis support](https://soumiganguly.com/dissertation-thesis-support/)
+- [Research data analysis](https://soumiganguly.com/student-data-analysis/)
+- [International services](https://soumiganguly.com/international-services/)
+- [Glossary](https://soumiganguly.com/glossary/)
+- [Contact](https://soumiganguly.com/contact/)

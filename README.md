@@ -1,21 +1,28 @@
-# Soumi Ganguly — HTML / CSS / JavaScript portfolio
+# Soumi Ganguly | Portfolio
 
-All public pages are real HTML files. Styling is in assets/css and pages-enhancements.css. Interaction and background motion are in pages-runtime.js. There is no React, TypeScript, npm installation, bundler or compilation step.
+A responsive HTML portfolio for [soumiganguly.com](https://soumiganguly.com), built for the existing Soumi19/portfolio GitHub Pages project. The portrait, fonts, writing samples and interface assets are local. There are no API keys or npm dependencies.
 
-## Preview
-Run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Use an HTTP server: opening index.html through file:// blocks module imports, content fetches and the PDF viewer in browsers.
+## How the site updates
 
-## GitHub Pages
-Use GitHub Desktop to clone Soumi19/portfolio. Back up your previous checkout. Replace its website contents with the contents of this package, keeping the checkout's .git directory. Remove the previous source and _next directories and previous workflow YAML files; this package contains its own .github/workflows/pages.yml. Commit and push. Settings → Pages → Source: GitHub Actions. The workflow deploys the plain files and refreshes public feeds daily.
+The existing GitHub Actions workflow runs when main changes, on a manual run and daily at 02:30 UTC (08:00 India time). This is the scheduled start. GitHub may queue the run. In Actions, open **HTML portfolio Pages and content sync** and select **Run workflow** to refresh early.
 
-## Custom domain
-Add the domain in GitHub Pages Settings, configure your registrar's GitHub Pages DNS records, and update site.config.json siteUrl to the exact HTTPS domain. The workflow updates canonical URLs, OpenGraph URLs, structured-data URLs and sitemaps. Relative assets and internal links work with repository URLs or a custom domain.
+- The public repository list comes from GitHub for Soumi19. The project archive and homepage use creation date, so committing to an old project does not displace a new one. A complete, successful fetch replaces the stored repository list.
+- Published writing comes from the Medium feed for @soumiganguly2021, Soumi’s ZNetwork author page, the public Muck Rack profile soumi-ganguly-1 when it can be read, and the HT Insight RSS feed for bylines matching both Soumi and Mahesh Ganguly. Listings link to original publications. Existing local readers and samples remain available.
+- The site keeps previous publications when an old post drops off a feed. A source failure logs a warning and leaves the other sources running. Listings are deduplicated by publication address or Medium post ID. Different publishers may carry the same piece.
+- A site without a readable public author feed, including some The Week or LinkedIn pages, may not appear automatically. The separate weekly discovery workflow submits possible matches for review. Search results never establish authorship.
+- To add a confirmed article, append an object with title, url (HTTPS), source and date (YYYY-MM-DD) to publications-approved.json. The coauthor field is optional. Commit it to main. Do not add unverified name matches.
+- New repository names and descriptions come from GitHub. The cover on a new project may be a general illustration. Add a matching WebP in images/projects named after the repository to customise it.
 
-## Content
-All existing 23 writing PDFs, reader pages, images, service copy, project information, education, experience and SEO metadata were retained. Edit HTML directly for text/layout changes. Edit data/portfolio.json for skill/sample metadata. PDF viewer has no download/print buttons; publicly delivered PDF bytes can still be saved by visitors.
+## Local use
 
-## Sync
-scripts/refresh-feeds.mjs fetches public Medium, GitHub and readable Muck Rack listings with retained fallbacks. scripts/sync-pages.mjs adds new article/repository cards and Medium reader pages using plain JavaScript. No paid API or server database is required. Muck Rack updates depend on publicly readable listings. Other platforms need a public feed/API added explicitly. Contact uses mailto and requires the visitor to send the message in their email app.
+Open index.html or use a local web server for the full PDF reader. From the extracted folder run `python3 -m http.server 8000` and open http://localhost:8000/. No database is required. The contact page prepares an email draft and visitors send it in their own email app. The portfolio assistant uses local answers.
 
-## Motion
-The background uses the supplied static-hosting silver-shard Canvas fix, with Pause/Play, reduced-motion support and hidden-tab suspension. The earlier WebGPU React AeroShards effect is not pixel-identical to this Canvas version. All pre-rendered layouts and content are preserved; browser visual comparison has not been completed in this workspace.
+## Editing and checks
+
+- Static styling and behaviour live in site.css, site.js and guide.js.
+- Edit scripts/build.py and scripts/design.py for layout and markup, and data/profile.json for professional details. Generated HTML is rebuilt on deployment.
+- Read-only portfolio details are in data/portfolio.json, data/articles.json, data/article-documents.json and data/reviews.json. The changing listings are data/repositories.json and data/discovered.json.
+- Python 3.11+ is recommended. Run `python3 scripts/test_feeds.py` for the offline checks, `python3 scripts/feeds.py` to refresh, then `python3 scripts/build.py` and `python3 scripts/check.py` to generate and check a clean dist folder. On GitHub the two Node entry points run Python with the existing Pages build process.
+- Keep the CNAME and .github/workflows directory. Use GitHub Actions as the Pages source. Keep all 23 PDFs and the bundled PDF.js licence. Files served by a public site can be saved by visitors.
+- To revert a release, revert its commit through GitHub or Git and let the normal Pages job complete. Never force-push a rollback.
+

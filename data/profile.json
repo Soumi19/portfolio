@@ -1,0 +1,1934 @@
+{
+  "services": {
+    "writing": {
+      "title": "Technical Content Writing",
+      "text": "Technical articles, documentation, research reports, academic writing support and SEO content, shaped around your subject, audience and brief.",
+      "scope": [
+        "Technical articles, AI explainers and SEO content",
+        "Documentation, requirements and business reports",
+        "Research reports, literature review support and presentations",
+        "Academic assignment planning, draft editing and referencing support"
+      ],
+      "results": [
+        "An agreed outline and research approach",
+        "Audience-focused draft with source attribution",
+        "Technical review, editing and agreed revisions"
+      ],
+      "process": "We start with the reader, purpose and subject matter. I research the topic, agree the structure, develop the draft and refine it against your feedback.",
+      "tools": [
+        "Google Docs",
+        "Microsoft Word",
+        "Grammarly",
+        "Markdown",
+        "Zotero",
+        "WordPress"
+      ],
+      "image": "images/services/writing.webp"
+    },
+    "data": {
+      "title": "Research, Data Analytics & AI/ML",
+      "text": "Connect your research question with the right analysis: literature reviews, statistics, forecasting and dashboards, supported by clear interpretation.",
+      "scope": [
+        "Data preparation and exploratory analysis",
+        "Statistical analysis and forecasting",
+        "Dashboards and research reporting",
+        "Prediction and time-series forecasting",
+        "Natural language processing and retrieval workflows",
+        "Computer vision and object detection",
+        "Recommendation prototypes and model evaluation"
+      ],
+      "results": [
+        "Prepared data and documented analytical steps",
+        "Charts, tables and an agreed dashboard or report",
+        "Interpretation of findings, assumptions and limitations"
+      ],
+      "process": "We define the question and available data, check quality, choose an appropriate method and communicate the findings with transparent interpretation.",
+      "tools": [
+        "Python",
+        "R",
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "IBM SPSS",
+        "Excel",
+        "MySQL",
+        "PyTorch",
+        "scikit-learn",
+        "TensorFlow",
+        "OpenAI",
+        "Hugging Face"
+      ],
+      "image": "images/services/data.webp"
+    },
+    "web": {
+      "title": "Website, Web & Mobile Application Development",
+      "text": "Build a professional digital presence with responsive websites and web applications that bring content, usability and practical functionality together.",
+      "scope": [
+        "Responsive business and portfolio websites",
+        "Purpose-built web application interfaces",
+        "Database-backed learning and business workflows",
+        "Responsive web applications and progressive web apps",
+        "Cross-platform mobile application planning",
+        "Interface design, API integration and usability review",
+        "Platform selection and release requirements"
+      ],
+      "results": [
+        "An agreed page structure and feature scope",
+        "Responsive interfaces and scoped server-side functionality",
+        "Navigation checks, documentation and handover"
+      ],
+      "process": "We clarify the audience and user journeys, agree content and features, develop the interface and functionality, then review the site across screen sizes.",
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "PHP",
+        "MySQL",
+        "Git",
+        "React Native",
+        "Flutter",
+        "Swift",
+        "Kotlin",
+        "Vue.js"
+      ],
+      "image": "images/services/web.webp"
+    },
+    "crm": {
+      "title": "Customised CRM Solutions",
+      "text": "Organise customer information, lead management and follow-ups through CRM interfaces designed around your business workflow and reporting needs.",
+      "scope": [
+        "Lead and customer records",
+        "Tasks, follow-ups and workflow interfaces",
+        "Reporting and role-based views"
+      ],
+      "results": [
+        "A requirements and workflow map",
+        "Agreed customer, lead and dashboard features",
+        "Documentation and a practical handover"
+      ],
+      "process": "We map how information moves through your business, define the essential records and permissions, and shape the interface around the agreed process.",
+      "tools": [
+        "PHP",
+        "SQL",
+        "MySQL",
+        "HTML",
+        "CSS"
+      ],
+      "image": "images/services/crm.webp"
+    },
+    "marketing": {
+      "title": "Digital Marketing",
+      "text": "Give your digital communication a clear direction through SEO website copy, editorial planning and campaign content grounded in audience needs.",
+      "scope": [
+        "SEO content and website copy",
+        "Editorial planning and campaign content",
+        "Content review and analytical reporting"
+      ],
+      "results": [
+        "Audience and content-direction brief",
+        "A practical editorial plan and agreed copy",
+        "Content recommendations and a reporting approach"
+      ],
+      "process": "We establish your audience, message and channels, research content needs, develop an editorial plan and refine the agreed material.",
+      "tools": [
+        "Google Analytics 4",
+        "Google Search Console",
+        "Google Ads",
+        "Meta Business Suite",
+        "WordPress"
+      ],
+      "image": "images/services/marketing.webp"
+    },
+    "social": {
+      "title": "Social Media Branding",
+      "text": "Express your brand consistently through a defined voice, social profile messaging, content planning and audience-focused post copy.",
+      "scope": [
+        "Brand voice and profile messaging",
+        "Content pillars, post copy and calendars",
+        "Consistent social communication"
+      ],
+      "results": [
+        "A brand-message and voice guide",
+        "An agreed content calendar and post copy",
+        "Creative direction and profile-content recommendations"
+      ],
+      "process": "We clarify how you want to be understood, define your content pillars and tone, then develop a manageable publishing plan and consistent messages.",
+      "tools": [
+        "Canva",
+        "Meta Business Suite",
+        "Buffer"
+      ],
+      "image": "images/services/social.webp"
+    },
+    "annotation": {
+      "title": "Data Annotation",
+      "text": "Clear labelling standards for AI and machine learning datasets.",
+      "scope": [
+        "Image, text, audio and video annotation workflows",
+        "Human review with appropriate AI-assisted tools",
+        "Labelling guidelines, validation and quality checks",
+        "Secure dataset organisation and handover"
+      ],
+      "results": [
+        "An agreed requirements and feasibility brief",
+        "Defined implementation scope and review criteria",
+        "Documentation and handover for agreed deliverables"
+      ],
+      "process": "We clarify the problem, assess feasibility, agree the scope and technical responsibilities, then review the deliverables against your requirements.",
+      "tools": [
+        "Label Studio",
+        "SuperAnnotate",
+        "CVAT",
+        "Python",
+        "AWS SageMaker Ground Truth"
+      ],
+      "image": "images/services/annotation.webp"
+    },
+    "iot": {
+      "title": "IoT Integration",
+      "text": "Connect devices, data and interfaces around a practical monitoring workflow.",
+      "scope": [
+        "Device communication and data collection planning",
+        "Real-time monitoring dashboards",
+        "Edge processing and cloud integration",
+        "Alerts and predictive maintenance prototypes"
+      ],
+      "results": [
+        "An agreed requirements and feasibility brief",
+        "Defined implementation scope and review criteria",
+        "Documentation and handover for agreed deliverables"
+      ],
+      "process": "We clarify the problem, assess feasibility, agree the scope and technical responsibilities, then review the deliverables against your requirements.",
+      "tools": [
+        "MQTT",
+        "Azure IoT",
+        "AWS IoT",
+        "LoRaWAN",
+        "Raspberry Pi"
+      ],
+      "image": "images/services/iot.webp"
+    },
+    "cloud": {
+      "title": "Cloud & DevOps",
+      "text": "Plan repeatable deployments and infrastructure suited to your application.",
+      "scope": [
+        "Cloud deployment and migration planning",
+        "Continuous integration and delivery workflows",
+        "Infrastructure as code and environment management",
+        "Containerisation, monitoring and handover"
+      ],
+      "results": [
+        "An agreed requirements and feasibility brief",
+        "Defined implementation scope and review criteria",
+        "Documentation and handover for agreed deliverables"
+      ],
+      "process": "We clarify the problem, assess feasibility, agree the scope and technical responsibilities, then review the deliverables against your requirements.",
+      "tools": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Docker",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "image": "images/services/cloud.webp"
+    },
+    "software": {
+      "title": "Custom Software Development",
+      "text": "Translate specific operational needs into an agreed application scope.",
+      "scope": [
+        "Requirements gathering and software architecture",
+        "Custom application interfaces and integrations",
+        "Modernisation and migration planning",
+        "Testing, maintenance planning and documentation"
+      ],
+      "results": [
+        "An agreed requirements and feasibility brief",
+        "Defined implementation scope and review criteria",
+        "Documentation and handover for agreed deliverables"
+      ],
+      "process": "We clarify the problem, assess feasibility, agree the scope and technical responsibilities, then review the deliverables against your requirements.",
+      "tools": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "image": "images/services/software.webp"
+    }
+  },
+  "industries": [
+    {
+      "title": "Healthcare",
+      "text": "",
+      "bullets": [
+        "Patient-management interfaces",
+        "Telemedicine workflows",
+        "Health-data reporting",
+        "Research and AI prototype support"
+      ]
+    },
+    {
+      "title": "Education",
+      "text": "",
+      "bullets": [
+        "Learning management systems",
+        "Virtual classroom interfaces",
+        "Educational applications",
+        "Assessment and learning analytics"
+      ]
+    },
+    {
+      "title": "Fintech",
+      "text": "",
+      "bullets": [
+        "Financial dashboards",
+        "Payment-provider integrations",
+        "Risk-analysis prototypes",
+        "Fraud-pattern exploration"
+      ]
+    },
+    {
+      "title": "Real Estate",
+      "text": "",
+      "bullets": [
+        "Property listing websites",
+        "Lead and customer management",
+        "Virtual-tour integrations",
+        "Property-management dashboards"
+      ]
+    },
+    {
+      "title": "Manufacturing",
+      "text": "",
+      "bullets": [
+        "IoT monitoring interfaces",
+        "Predictive maintenance analysis",
+        "Supply-chain reporting",
+        "Quality-control analytics"
+      ]
+    },
+    {
+      "title": "Retail & eCommerce",
+      "text": "",
+      "bullets": [
+        "Online storefronts",
+        "Inventory and sales reporting",
+        "Recommendation prototypes",
+        "Connected customer workflows"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "title": "Frontend",
+      "text": "",
+      "bullets": [
+        "React",
+        "Vue.js",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "title": "Backend",
+      "text": "",
+      "bullets": [
+        "Node.js",
+        "Python",
+        "Django",
+        "FastAPI",
+        "Java",
+        "Spring",
+        ".NET"
+      ]
+    },
+    {
+      "title": "Mobile",
+      "text": "",
+      "bullets": [
+        "React Native",
+        "Flutter",
+        "Swift",
+        "Kotlin",
+        "Ionic",
+        "Expo"
+      ]
+    },
+    {
+      "title": "Cloud & DevOps tools",
+      "text": "",
+      "bullets": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Docker",
+        "Kubernetes",
+        "Terraform"
+      ]
+    },
+    {
+      "title": "Databases",
+      "text": "",
+      "bullets": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Elasticsearch",
+        "Cassandra"
+      ]
+    },
+    {
+      "title": "AI & machine learning",
+      "text": "",
+      "bullets": [
+        "TensorFlow",
+        "PyTorch",
+        "OpenAI",
+        "Hugging Face",
+        "scikit-learn",
+        "Keras"
+      ]
+    },
+    {
+      "title": "IoT & embedded systems",
+      "text": "",
+      "bullets": [
+        "MQTT",
+        "Azure IoT",
+        "AWS IoT",
+        "LoRaWAN",
+        "Raspberry Pi",
+        "Arduino"
+      ]
+    },
+    {
+      "title": "Testing & quality",
+      "text": "",
+      "bullets": [
+        "Jest",
+        "Cypress",
+        "Selenium",
+        "Pytest",
+        "JUnit",
+        "Postman"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "date": "June 2022–Present",
+      "mode": "Freelance · Remote",
+      "title": "Technical Content Writer",
+      "text": "Freelance",
+      "bullets": [
+        "In plain words: A technical content writer turns complicated subjects such as software, data, engineering and research into clear articles, guides and reports that people outside the field can follow.",
+        "What the work involved: Research-led technical, academic and business writing, from the first round of research to a finished, well-structured document written for a particular audience and brief.",
+        "Tools and methods: Researching reliable sources, outlining, drafting, editing and fact-checking, using tools such as Google Docs, Microsoft Word, Grammarly, Markdown, Zotero and WordPress.",
+        "Skills it built: Translating complex technical concepts into structured, understandable content, writing analytical reports and business documentation informed by stakeholder requirements, and SEO-aware writing so pages can be found in search.",
+        "How it helps a client: You receive documentation, articles or research reports that are accurate, easy to read and ready to publish, whether you are a business, a researcher or a student."
+      ]
+    },
+    {
+      "date": "August–September 2024",
+      "mode": "Internship · Remote",
+      "title": "Web Developer",
+      "text": "UR Technology and Computers",
+      "bullets": [
+        "In plain words: A web developer builds the visible pages of a website and the behind-the-scenes logic that makes it work. This was a remote internship in August–September 2024.",
+        "What the work involved: Developing a Virtual Learning Environment, an online platform where learners can sign in and use course material, with PHP, SQL and HTML/CSS.",
+        "Tools and methods: PHP and SQL for the server-side functionality and the database, and HTML and CSS for the pages visitors see.",
+        "Skills it built: Responsive interfaces that adapt to phones and computers, input sanitisation (cleaning what users type in so it cannot cause harm) and role-based access controls (giving different users different permissions).",
+        "How it helps a client: It joins writing with hands-on development, so technical systems such as websites, web applications and CRM tools can be explained accurately and planned with security in mind."
+      ]
+    },
+    {
+      "date": "August 2023–July 2024",
+      "mode": "Full-time · India · Remote",
+      "title": "Book Author",
+      "text": "Uolo.com",
+      "bullets": [
+        "In plain words: A book author researches, plans and writes the content of a book so that readers can learn a subject step by step.",
+        "What the work involved: A full-time, remote authoring role with Uolo.com in India, running from August 2023 to July 2024.",
+        "Tools and methods: Book authoring typically relies on a clear outline, careful research, drafting and rounds of revision, with a consistent structure and tone across chapters.",
+        "Skills it built: Organising a large subject into a logical order, keeping language consistent across long documents and working to deadlines on a long-form project.",
+        "How it helps a client: Long-form experience suits manuals, guides, white papers and other book-length documentation that must stay consistent from start to finish."
+      ]
+    },
+    {
+      "date": "June–August 2023",
+      "mode": "Full-time · On-site",
+      "title": "Subject Matter Expert",
+      "text": "Academia Xperts · Kolkata, West Bengal, India",
+      "bullets": [
+        "In plain words: A subject matter expert is the person who knows a topic in depth and makes sure the content or answers about it are accurate.",
+        "What the work involved: A full-time, on-site role in Kolkata, West Bengal, from June to August 2023, working with Academia Xperts.",
+        "Tools and methods: Expert work generally means checking facts, explaining concepts correctly and supporting academic or technical material with sound subject knowledge.",
+        "Skills it built: Accuracy and attention to detail, and applying a computer science and data science background to real academic and technical questions.",
+        "How it helps a client: Technical content that has been checked by someone with a computer science foundation is more reliable and easier to trust."
+      ]
+    },
+    {
+      "date": "April 2022–June 2023",
+      "mode": "Freelance · Remote",
+      "title": "Technical Content Writer",
+      "text": "Way2Class",
+      "bullets": [
+        "In plain words: Way2Class is the earliest role listed here: the start of a technical writing career as a freelancer, working remotely.",
+        "What the work involved: Research and technical content writing, with an emphasis on communicating technical concepts clearly.",
+        "Tools and methods: Researching a topic, breaking it into simple steps, and drafting and editing clear explanations for readers.",
+        "Skills it built: Clear structure, plain-language explanation of technical ideas and meeting freelance deadlines.",
+        "How it helps a client: It is the foundation of the current freelance practice: the same research-first approach now used for client articles, documentation and reports."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "date": "2026–Present",
+      "mode": "",
+      "title": "MBA in Operations Management",
+      "text": "IGNOU · Indira Gandhi National Open University",
+      "bullets": [
+        "In plain words: An MBA in Operations Management teaches how organisations run smoothly: planning work, managing processes and resources, and leading teams. IGNOU is the Indira Gandhi National Open University, one of India’s open and distance universities.",
+        "What it covers: Business operations, organisational processes and management. This programme is ongoing (2026–present).",
+        "How it adds to a technical background: It pairs technical knowledge with a business view of how work flows through an organisation, which helps when gathering requirements for a project.",
+        "Skills it builds: Process thinking, planning and organisation, and an understanding of what stakeholders need from a report, a website or a system.",
+        "How it helps a client: Technical writing, analytics and CRM or website work can be shaped around real business workflows, not only technical features."
+      ]
+    },
+    {
+      "date": "2022–2026",
+      "mode": "",
+      "title": "B.Tech in Computer Science & Engineering (Data Science)",
+      "text": "MCKV Institute of Engineering",
+      "bullets": [
+        "In plain words: A B.Tech is a four-year engineering degree. This one is in computer science with a data science focus: how computers store data, analyse it and learn patterns from it.",
+        "What it covers: Data science technology, machine learning and computer vision foundations.",
+        "Where it shows up: In hands-on work such as real-time object detection, AI-driven cheat detection and rainfall trend analysis, which you can browse on the projects page.",
+        "Tools and methods: Python, R and SQL for working with data, plus libraries such as Pandas, scikit-learn, OpenCV and PyTorch.",
+        "How it helps a client: Data analysis, forecasting and AI topics can be explained accurately and turned into clear reports, dashboards and technical content."
+      ]
+    },
+    {
+      "date": "2019–2022",
+      "mode": "",
+      "title": "Diploma in Computer Science Engineering",
+      "text": "SCM Institute of Engineering and Technology",
+      "bullets": [
+        "In plain words: A diploma in computer science engineering is a three-year technical programme (2019–2022) that teaches the practical basics of computers and programming.",
+        "What it covers: A foundation in programming, computing and technical problem-solving.",
+        "Why it matters: It was the first step of a technical education, the base on which later data science and web development work was built.",
+        "Skills it built: Reading and writing code, breaking a problem into steps and testing a solution until it works.",
+        "How it helps a client: Writing about software and systems is more accurate when it comes from having worked with them directly."
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "IBM SPSS",
+      "text": "Statistical analysis and research tools.",
+      "bullets": [
+        "In plain words: SPSS is software used to analyse survey and research data and to test whether results are statistically meaningful.",
+        "What it covers: Statistical analysis and research tools.",
+        "Where it is used: Dissertations, academic research, surveys and business reports.",
+        "How it helps a client: Students and researchers get their data analysed clearly, with results ready to put into a report. See student data analysis support."
+      ]
+    },
+    {
+      "title": "Cyber Security Foundation Professional Certificate",
+      "text": "A foundation in cybersecurity concepts.",
+      "bullets": [
+        "In plain words: Cyber security is about keeping computers, websites and data safe from misuse.",
+        "What it covers: A foundation in cybersecurity concepts.",
+        "Where it shows up: In safe handling of user input and access permissions when building websites and web applications.",
+        "How it helps a client: Websites and web applications are planned with basic security in mind from the start."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "answer-engine-optimisation-aeo",
+      "link": "digital-marketing",
+      "title": "Answer engine optimisation (AEO)",
+      "text": "Structuring content so search engines and AI assistants can lift a clear, direct answer from it, using question headings, short answers and supporting detail.",
+      "bullets": []
+    },
+    {
+      "id": "brand-voice",
+      "link": "social-branding",
+      "title": "Brand voice",
+      "text": "The personality and tone of a brand’s writing, for example warm, expert or playful.",
+      "bullets": []
+    },
+    {
+      "id": "chi-square-test",
+      "link": "student-data-analysis",
+      "title": "Chi-square test",
+      "text": "A test that checks whether two categorical variables are associated, for example by comparing counts across groups.",
+      "bullets": []
+    },
+    {
+      "id": "computer-vision",
+      "link": "projects",
+      "title": "Computer vision",
+      "text": "A field of artificial intelligence that lets computers interpret images and video, for example by detecting objects.",
+      "bullets": []
+    },
+    {
+      "id": "content-pillar",
+      "link": "social-branding",
+      "title": "Content pillar",
+      "text": "A core theme a brand returns to regularly, such as education or customer stories, so posts stay consistent and easy to plan.",
+      "bullets": []
+    },
+    {
+      "id": "crm-customer-relationship-management",
+      "link": "crm",
+      "title": "CRM (customer relationship management)",
+      "text": "Software that stores customer records, tracks leads and follow-ups, and reports on customer relationships.",
+      "bullets": []
+    },
+    {
+      "id": "dashboard",
+      "link": "data-ai",
+      "title": "Dashboard",
+      "text": "A visual display of key figures and charts, usually interactive, that lets people monitor performance at a glance.",
+      "bullets": []
+    },
+    {
+      "id": "data-analytics",
+      "link": "data-ai",
+      "title": "Data analytics",
+      "text": "Examining data to find patterns, explain what happened and support decisions, using summaries, charts and statistical methods.",
+      "bullets": []
+    },
+    {
+      "id": "descriptive-statistics",
+      "link": "student-data-analysis",
+      "title": "Descriptive statistics",
+      "text": "Summaries such as the mean, median and spread that describe what a dataset looks like.",
+      "bullets": []
+    },
+    {
+      "id": "editorial-plan",
+      "link": "digital-marketing",
+      "title": "Editorial plan",
+      "text": "A schedule of topics, formats, owners and publishing dates that keeps content consistent instead of ad hoc.",
+      "bullets": []
+    },
+    {
+      "id": "generative-engine-optimisation-geo",
+      "link": "digital-marketing",
+      "title": "Generative engine optimisation (GEO)",
+      "text": "Making content easy for AI assistants to understand, trust and cite: clear facts, consistent details about who you are, fresh dates and mentions on other trusted sites.",
+      "bullets": []
+    },
+    {
+      "id": "harvard-and-apa-referencing",
+      "link": "academic-research-support",
+      "title": "Harvard and APA referencing",
+      "text": "Two author-date citation styles. Always use the exact style and edition your university or journal requires.",
+      "bullets": []
+    },
+    {
+      "id": "hypothesis-test",
+      "link": "student-data-analysis",
+      "title": "Hypothesis test",
+      "text": "A procedure for judging whether a pattern in a sample is likely to reflect something real rather than chance.",
+      "bullets": []
+    },
+    {
+      "id": "input-sanitisation",
+      "link": "web-development",
+      "title": "Input sanitisation",
+      "text": "Cleaning or rejecting what users type into forms so malicious or malformed data cannot harm a system.",
+      "bullets": []
+    },
+    {
+      "id": "literature-review",
+      "link": "dissertation-thesis-support",
+      "title": "Literature review",
+      "text": "A critical summary of existing research on a topic that shows what is known, what is debated and where the gap is.",
+      "bullets": []
+    },
+    {
+      "id": "machine-learning",
+      "link": "data-ai",
+      "title": "Machine learning",
+      "text": "Building models that learn patterns from data so they can predict or classify new cases.",
+      "bullets": []
+    },
+    {
+      "id": "regression",
+      "link": "student-data-analysis",
+      "title": "Regression",
+      "text": "A method for estimating how an outcome relates to one or more other factors.",
+      "bullets": []
+    },
+    {
+      "id": "reliability-cronbach-s-alpha",
+      "link": "student-data-analysis",
+      "title": "Reliability (Cronbach’s alpha)",
+      "text": "How consistently a questionnaire scale measures what it should. Cronbach’s alpha is a common statistic for checking it.",
+      "bullets": []
+    },
+    {
+      "id": "research-methodology",
+      "link": "dissertation-thesis-support",
+      "title": "Research methodology",
+      "text": "The plan and justification for how research is carried out: the design, sample, data collection and analysis.",
+      "bullets": []
+    },
+    {
+      "id": "responsive-design",
+      "link": "web-development",
+      "title": "Responsive design",
+      "text": "Page layouts that adapt to the screen size so a site works on phones, tablets and desktop monitors.",
+      "bullets": []
+    },
+    {
+      "id": "role-based-access-control",
+      "link": "web-development",
+      "title": "Role-based access control",
+      "text": "Giving users permissions according to their role, so people can see and do only what their job requires.",
+      "bullets": []
+    },
+    {
+      "id": "search-intent",
+      "link": "digital-marketing",
+      "title": "Search intent",
+      "text": "The goal behind a search: to learn something, find a specific site, compare options or take an action. Content performs best when it matches the intent.",
+      "bullets": []
+    },
+    {
+      "id": "seo-content",
+      "link": "digital-marketing",
+      "title": "SEO content",
+      "text": "Pages and articles written to answer what people search for, using a clear structure, relevant terms and accurate information.",
+      "bullets": []
+    },
+    {
+      "id": "spss",
+      "link": "student-data-analysis",
+      "title": "SPSS",
+      "text": "IBM SPSS Statistics is software widely used in the social sciences to manage data and run statistical tests.",
+      "bullets": []
+    },
+    {
+      "id": "t-test",
+      "link": "student-data-analysis",
+      "title": "t-test",
+      "text": "A hypothesis test that compares the averages of two groups.",
+      "bullets": []
+    },
+    {
+      "id": "technical-content-writing",
+      "link": "writing",
+      "title": "Technical content writing",
+      "text": "Writing that explains specialised subjects such as software, data, engineering or research accurately for a defined audience.",
+      "bullets": []
+    },
+    {
+      "id": "technical-documentation",
+      "link": "writing",
+      "title": "Technical documentation",
+      "text": "Written material that explains how a product, system or process works or how to use it, such as user guides, how-to articles and reference pages.",
+      "bullets": []
+    },
+    {
+      "id": "time-series-and-forecasting",
+      "link": "data-ai",
+      "title": "Time series and forecasting",
+      "text": "A time series is data recorded over time. Forecasting uses past patterns to estimate future values, and ARIMA is a classic statistical model for it.",
+      "bullets": []
+    },
+    {
+      "id": "web-application",
+      "link": "web-development",
+      "title": "Web application",
+      "text": "A site people use to do things, such as signing in, submitting forms or managing records, rather than only reading pages.",
+      "bullets": []
+    }
+  ],
+  "enquiries": [
+    "Technical writing",
+    "Academic writing support",
+    "Research reports & presentations",
+    "Research & data analytics",
+    "Website / web application",
+    "Customised CRM",
+    "Digital marketing / branding",
+    "Data Annotation",
+    "IoT Integration",
+    "Cloud & DevOps",
+    "AI & Machine Learning Solutions",
+    "Web & Mobile Applications",
+    "Custom Software Development",
+    "Career / research opportunity"
+  ],
+  "pages": {
+    "experience": {
+      "title": "Professional Experience in Writing, Data & Technology | Soumi Ganguly",
+      "desc": "Explore Soumi Ganguly’s professional experience across technical writing, analytics, software and digital projects.",
+      "intro": "A professional background in freelance technical writing, research and web development, connecting subject knowledge with hands-on project experience.",
+      "faqs": [
+        [
+          "What kind of writing does Soumi Ganguly do?",
+          "Technical articles, documentation, research reports, academic writing support and SEO content, shaped around your subject, audience and brief. See the technical writing service."
+        ],
+        [
+          "Does she only write, or does she also build things?",
+          "Both. Alongside writing there is hands-on web development experience, and the services page covers websites, customised CRM, data analytics and AI work."
+        ],
+        [
+          "Does she work with clients outside India?",
+          "Yes. She works remotely with clients in India and abroad. Details are on the international services page."
+        ],
+        [
+          "How can I start a project?",
+          "Use the contact page or email contact@soumiganguly.com with a short brief. The scope, deliverables and timeline are agreed before work starts."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "data-ai": {
+      "title": "Data Analytics & AI Services | Soumi Ganguly",
+      "desc": "Explore data analytics, dashboards, statistical modelling, forecasting and machine learning projects by Soumi Ganguly.",
+      "intro": "From statistical research and forecasting to dashboards and applied AI, I turn analytical work into clear findings, documented methods and useful reports.",
+      "faqs": [
+        [
+          "Which data analysis and research tasks can you support?",
+          "I support data cleaning, exploratory analysis, survey statistics, forecasting, data visualisation, dashboard development and applied machine learning. The method is chosen around the research question, dataset and reporting requirements."
+        ],
+        [
+          "Which software do you use for analytics?",
+          "My toolkit includes Python, R, SQL, Power BI, Tableau, IBM SPSS and Excel. Depending on the brief, I use Pandas, NumPy, scikit-learn, Matplotlib or ggplot2 for preparation, modelling and visualisation."
+        ],
+        [
+          "What evidence of your data and AI work is available?",
+          "My project portfolio includes computer vision, anomaly detection, time-series forecasting and business dashboards. Public GitHub repositories provide source code and documentation where available."
+        ],
+        [
+          "What is the difference between data analytics and machine learning?",
+          "Data analytics examines existing data to describe what happened and why, usually through summaries, charts and statistical tests. Machine learning builds models that learn patterns from data to predict or classify new cases."
+        ],
+        [
+          "Which tools do you use for dashboards?",
+          "Power BI and Tableau are used for interactive dashboards, with Excel, SQL, Python or R used to prepare and analyse the data behind them."
+        ],
+        [
+          "Can you help a small business with data analysis?",
+          "Yes. Sales, customer or operations data can be turned into clear reports and dashboards that show trends and support decisions. Start by describing the question you want answered."
+        ],
+        [
+          "How should I handle sensitive data?",
+          "Discuss data sensitivity before sharing anything. Where possible, send anonymised data and agree how files will be shared and handled before analysis begins."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "Statistical research",
+          "text": "Survey analysis, descriptive and inferential statistics, methodology selection and transparent interpretation.",
+          "bullets": []
+        },
+        {
+          "title": "Predictive modelling",
+          "text": "Classification, anomaly detection and time-series forecasting using Python and R.",
+          "bullets": []
+        },
+        {
+          "title": "Dashboards & reporting",
+          "text": "Power BI, Tableau and Excel reporting with SQL-backed data preparation and clear narratives.",
+          "bullets": []
+        },
+        {
+          "title": "What we can develop",
+          "text": "Researchers, universities and businesses needing practical analytical support.",
+          "bullets": [
+            "Data preparation and exploratory analysis",
+            "Statistical analysis and forecasting",
+            "Dashboards and research reporting"
+          ]
+        },
+        {
+          "title": "What you receive",
+          "text": "The question, data sources, review points and reporting dates are agreed before analysis begins.",
+          "bullets": [
+            "Prepared data and documented analytical steps",
+            "Charts, tables and an agreed dashboard or report",
+            "Interpretation of findings, assumptions and limitations"
+          ]
+        },
+        {
+          "title": "How the work progresses",
+          "text": "We define the question and available data, check quality, choose an appropriate method and communicate the findings with transparent interpretation.",
+          "bullets": [
+            "Python",
+            "R",
+            "SQL",
+            "Power BI",
+            "Tableau",
+            "IBM SPSS",
+            "Excel",
+            "MySQL"
+          ]
+        }
+      ],
+      "points": [
+        "Prepared datasets and exploratory analysis",
+        "Statistical and analytical reports",
+        "Dashboards and data visualisations",
+        "Forecasting and model-based interpretation"
+      ],
+      "paragraphs": [
+        "Meaningful analysis starts with a clear question and a method that fits the evidence.",
+        "I work across data cleaning, exploratory analysis, statistical modelling, forecasting and visual reporting. Machine learning and computer vision projects add practical experience with classification, anomaly detection and object recognition.",
+        "For researchers and organisations, I can support the analytical process and communicate findings through structured reports and clear visualisations."
+      ]
+    },
+    "dissertation-thesis-support": {
+      "title": "Dissertation & Thesis Research Guidance | Soumi Ganguly",
+      "desc": "Dissertation and thesis guidance covering research questions, literature structure, methodology, analysis interpretation and academic editing.",
+      "intro": "Get focused support at the stage where you need it: refining a topic, aligning aims and objectives, developing a literature review, explaining methodology, interpreting results or editing a draft. Support follows your research brief and available evidence.",
+      "faqs": [
+        [
+          "What should I send for a dissertation enquiry?",
+          "Send your research topic, programme level, brief, supervisor feedback, completed chapters, referencing style and deadline. Include the dataset or questionnaire if analysis is required."
+        ],
+        [
+          "Can you support a thesis already in progress?",
+          "Yes. State the specific chapter or problem you need help with so the scope can be discussed before work begins."
+        ],
+        [
+          "Do you write the dissertation for me?",
+          "No. Support is guidance, feedback and editing on your own research. You remain responsible for authorship and submission, and for following your institution’s academic-integrity rules."
+        ],
+        [
+          "Can you help with methodology and survey design?",
+          "Yes. Methodology guidance covers choosing between qualitative and quantitative approaches and designing surveys so the method fits your research question."
+        ],
+        [
+          "Can you help interpret my results?",
+          "Yes. You can discuss how to read your findings and explain them in the discussion chapter. For statistical analysis see research data analysis support."
+        ],
+        [
+          "Can you help with the literature review?",
+          "Yes. Guidance covers searching for sources, organising them by theme and writing a critical synthesis in your own words rather than a list of summaries."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "Tell me where you are",
+          "text": "Share the stage you have reached and the chapter or problem you want help with.",
+          "bullets": []
+        },
+        {
+          "title": "Agree the focus",
+          "text": "Scope and availability are discussed before work begins, so the support matches the stage.",
+          "bullets": []
+        },
+        {
+          "title": "Work stage by stage",
+          "text": "Receive feedback and guidance on that stage, then move to the next with a clearer plan.",
+          "bullets": []
+        }
+      ],
+      "points": [
+        "Topic feasibility, aims, objectives and research questions",
+        "Literature review structure and critical synthesis guidance",
+        "Survey design and qualitative or quantitative methodology",
+        "Results interpretation, discussion feedback and final editing",
+        "Your research topic and programme level",
+        "The brief and any supervisor feedback",
+        "Completed chapters or notes",
+        "Referencing style and deadline",
+        "Your dataset or questionnaire, if analysis is required"
+      ],
+      "paragraphs": [
+        "A dissertation is easier when each stage has a clear purpose. Support follows your research brief and the evidence you have, whether you are choosing a topic, drafting a chapter or preparing the final edit."
+      ]
+    },
+    "education": {
+      "title": "Education & Technical Qualifications | Soumi Ganguly",
+      "desc": "Education, technical qualifications and continuing professional development of Soumi Ganguly.",
+      "intro": "B.Tech in Computer Science & Engineering (Data Science), MCKV Institute of Engineering, 2022–2026; MBA in Operations Management, IGNOU, 2026–Present.",
+      "faqs": [
+        [
+          "Why does an MBA matter alongside computer science?",
+          "Technology projects succeed when they fit how a business actually works. Operations management adds the process and planning view that complements technical skills."
+        ],
+        [
+          "What does the data science specialisation cover?",
+          "Data science technology, machine learning and computer vision foundations, applied in projects you can browse on the projects page."
+        ],
+        [
+          "Which languages does she work in?",
+          "English, Bengali and Hindi."
+        ],
+        [
+          "Can she help with student research and data analysis?",
+          "Yes. See student data analysis support and dissertation and thesis support."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "articles": {
+      "title": "Technical Writing, AI & Data Science Articles | Soumi Ganguly",
+      "desc": "Read Soumi Ganguly’s published articles and insights on technology, data science, research, software and digital transformation.",
+      "intro": "Explore Soumi Ganguly’s published articles on AI, data science and technology, alongside co-authored perspectives on international affairs and original source links.",
+      "faqs": [],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "about": {
+      "title": "About Soumi Ganguly — Technical Writer & Data Analyst | Soumi Ganguly",
+      "desc": "Meet Soumi Ganguly, a technical content writer and data professional working on research, web applications and business technology.",
+      "intro": "Soumi Ganguly brings 4+ years of technical content writing experience to research-led communication, data analytics and purposeful digital development.",
+      "faqs": [
+        [
+          "Where is Soumi Ganguly based?",
+          "Soumi Ganguly is based in Howrah, West Bengal, India, and works remotely with clients in India and abroad."
+        ],
+        [
+          "What languages does Soumi work in?",
+          "English, Bengali and Hindi."
+        ],
+        [
+          "What qualifications does Soumi have?",
+          "A B.Tech in Computer Science & Engineering (Data Science), a Diploma in Computer Science Engineering, an ongoing MBA in Operations Management, and IBM SPSS and Cyber Security Foundation certificates."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "reviews": {
+      "title": "Client Reviews & Testimonials | Soumi Ganguly",
+      "desc": "Read client feedback about technical writing, data analytics, research, web development and related project services.",
+      "intro": "",
+      "faqs": [],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "web-development": {
+      "title": "Website & Web Application Development | Soumi Ganguly",
+      "desc": "Responsive website and web application development for businesses and professionals. Discuss content, user journeys, integrations and delivery.",
+      "intro": "Responsive websites and web applications that connect clear content, intuitive interfaces and practical functionality for businesses and professionals.",
+      "faqs": [
+        [
+          "What types of websites and applications do you develop?",
+          "I offer responsive professional portfolios, business websites, web applications and customised CRM interfaces. Features, backend requirements and handover materials are agreed before implementation."
+        ],
+        [
+          "Can a website include a dashboard or customer workflow?",
+          "Yes. A scoped web application can include dashboards, customer records, role-based interfaces and agreed workflow features. The design follows the people using the system and the information they need."
+        ],
+        [
+          "Where can I review your development experience?",
+          "The Projects page includes public repositories and selected work from my CV. My Virtual Learning Environment project used PHP, SQL and HTML/CSS at UR Technology and Computers."
+        ],
+        [
+          "What does a freelance web developer do?",
+          "A freelance web developer plans, builds and maintains websites and web applications, from the pages visitors see to the server-side logic and database behind them."
+        ],
+        [
+          "Will my website work well on mobile phones?",
+          "Yes. Sites are built with responsive layouts and reviewed across screen sizes, so pages adapt from small phones to large desktop monitors."
+        ],
+        [
+          "What is the difference between a website and a web application?",
+          "A website mainly presents information. A web application lets users do things, such as sign in, submit forms or manage records, so it needs server-side logic, a database and access controls."
+        ],
+        [
+          "Can you build a site with a contact form or user login?",
+          "Yes. Forms and login features can be built with input sanitisation and role-based access controls, so different users see only what they should."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "Website development",
+          "text": "Professional portfolios, business websites and content-led experiences with responsive layouts and clear navigation.",
+          "bullets": []
+        },
+        {
+          "title": "Web applications",
+          "text": "Purpose-built interfaces and server-side functionality for practical business and learning requirements.",
+          "bullets": []
+        },
+        {
+          "title": "Customised CRM",
+          "text": "Lead organisation, customer records, follow-up workflows and reporting, scoped to your requirements.",
+          "bullets": []
+        },
+        {
+          "title": "What we can develop",
+          "text": "Businesses, academics and professionals building a credible digital presence.",
+          "bullets": [
+            "Responsive business and portfolio websites",
+            "Purpose-built web application interfaces",
+            "Database-backed learning and business workflows"
+          ]
+        },
+        {
+          "title": "What you receive",
+          "text": "The pages, features, design review points and launch date are agreed before development begins.",
+          "bullets": [
+            "An agreed page structure and feature scope",
+            "Responsive interfaces and scoped server-side functionality",
+            "Navigation checks, documentation and handover"
+          ]
+        },
+        {
+          "title": "How the work progresses",
+          "text": "We clarify the audience and user journeys, agree content and features, develop the interface and functionality, then review the site across screen sizes.",
+          "bullets": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "TypeScript",
+            "PHP",
+            "MySQL",
+            "Git"
+          ]
+        }
+      ],
+      "points": [
+        "Responsive website or application interfaces",
+        "Agreed backend-connected functionality",
+        "Dashboard and role-based interface design",
+        "Documentation and handover"
+      ],
+      "paragraphs": [
+        "A website should make your work easier to understand. A system should make your work easier to do.",
+        "I develop responsive websites and web applications, with experience building a PHP-based Virtual Learning Environment. I also offer customised CRM solutions shaped around your sales, customer and reporting workflows."
+      ]
+    },
+    "crm": {
+      "title": "Custom CRM Development Services | Soumi Ganguly",
+      "desc": "Custom CRM planning and development for lead tracking, follow-ups, dashboards and business workflows. Discuss your requirements with Soumi Ganguly.",
+      "intro": "Bring customer records, lead pipelines, follow-ups and reporting into a customised CRM interface shaped around the way your team works.",
+      "faqs": [
+        [
+          "What can a customised CRM include?",
+          "A customised CRM can include customer records, lead pipelines, tasks, follow-up workflows, role-based dashboards and reporting views. The agreed scope reflects your business process and existing systems."
+        ],
+        [
+          "How is the CRM scope agreed?",
+          "We first map the workflow, user roles and information requirements. The brief defines the features, technical responsibilities, review criteria and documentation before development begins."
+        ],
+        [
+          "Can CRM development connect with website development?",
+          "Yes. CRM requirements can be discussed alongside a website or web application brief, with interfaces and data flows planned around the agreed business workflow."
+        ],
+        [
+          "What is a custom CRM?",
+          "A custom CRM is customer relationship management software built around how your team actually works, tracking customer records, leads, follow-up tasks and reports in one place instead of forcing your process into a generic tool."
+        ],
+        [
+          "Do I need a CRM or is a spreadsheet enough?",
+          "A spreadsheet is enough while one or two people track a few contacts. A CRM becomes useful when several people need shared records, follow-up reminders, permissions and reports."
+        ],
+        [
+          "What can a custom CRM track?",
+          "Typical items are customer details, enquiry sources, lead stages, follow-up tasks, notes and sales or service reports. The fields and stages are defined from your workflow map."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "What we can develop",
+          "text": "Teams seeking a system that reflects their customer-management process.",
+          "bullets": [
+            "Lead and customer records",
+            "Tasks, follow-ups and workflow interfaces",
+            "Reporting and role-based views"
+          ]
+        },
+        {
+          "title": "What you receive",
+          "text": "The CRM scope, user roles, review stages and handover date are agreed before development starts.",
+          "bullets": [
+            "A requirements and workflow map",
+            "Agreed customer, lead and dashboard features",
+            "Documentation and a practical handover"
+          ]
+        },
+        {
+          "title": "How the work progresses",
+          "text": "We map how information moves through your business, define the essential records and permissions, and shape the interface around the agreed process.",
+          "bullets": [
+            "PHP",
+            "SQL",
+            "MySQL",
+            "HTML",
+            "CSS"
+          ]
+        }
+      ],
+      "points": [
+        "Customer and contact organisation",
+        "Lead pipeline interfaces",
+        "Task and follow-up workflows",
+        "Role-based dashboard interfaces",
+        "Business process digitisation",
+        "Analytics and reporting views",
+        "Requirements and workflow map",
+        "Custom dashboard and interface design",
+        "Agreed customer/lead features",
+        "Documentation and handover"
+      ],
+      "paragraphs": [
+        "I develop customised CRM interfaces that bring customer records, lead pipelines, follow-up tasks and reporting into a structured workflow. Requirements, user roles and essential features are mapped before implementation."
+      ]
+    },
+    "international-services": {
+      "title": "Remote Technical Writing & Digital Services Worldwide | Soumi Ganguly",
+      "desc": "Remote technical writing, data analytics, CRM and web development support for businesses in India, the UK, USA, Kuwait and New Zealand.",
+      "intro": "India-based technical writer Soumi Ganguly welcomes remote writing, data analytics, website and CRM projects from India, the UK, the USA and beyond.",
+      "faqs": [
+        [
+          "Where is Soumi Ganguly based?",
+          "Soumi Ganguly is based in Howrah, West Bengal, India. She welcomes remote technical writing, data analytics and digital development enquiries from India, the UK, the USA and other international markets."
+        ],
+        [
+          "Can we work together remotely from another country?",
+          "Yes. Share your project goals, audience and preferred time zone through the contact form. Communication channels, review stages and any meeting times are agreed before work starts."
+        ],
+        [
+          "Which services are available for international projects?",
+          "Services include technical content writing, research communication, data analytics, website and web application development, customised CRM, digital marketing and social media branding. Each brief is assessed for scope and feasibility."
+        ],
+        [
+          "What should I include in my project enquiry?",
+          "Include your objective, target audience, required deliverables, available source material or data, preferred timeline, budget range and relevant technical constraints. This helps define a realistic scope."
+        ],
+        [
+          "How can I assess your work before enquiring?",
+          "Review the Articles & Publications page for original published writing, the Projects page for technical work, and the Experience page for professional background. Published PDF samples, when available, can be viewed on the Technical Writing page."
+        ],
+        [
+          "Does a time-zone difference affect delivery?",
+          "Time zone and deadline are agreed at the start, and updates are shared in writing so work can progress across time zones without live meetings for every step."
+        ],
+        [
+          "Which countries can I contact Soumi from?",
+          "Remote enquiries are welcome from India, the UK, the USA and other countries."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "For businesses",
+          "text": "Technical articles, SEO website copy, professional websites, CRM interfaces and digital brand messaging.",
+          "bullets": []
+        },
+        {
+          "title": "For researchers and universities",
+          "text": "Research communication, statistical analysis, forecasting, analytical reporting and data visualisation.",
+          "bullets": []
+        },
+        {
+          "title": "For publishers and technology teams",
+          "text": "Research-based explainers, technical documentation and content that makes software, AI and data subjects accessible.",
+          "bullets": []
+        }
+      ],
+      "points": [],
+      "paragraphs": [
+        "I’m Soumi Ganguly, a technical content writer with 4+ years of experience, based in Howrah, West Bengal, India. My work connects research-led writing with data analytics and digital development.",
+        "For projects in India, the UK, the USA and other international markets, the starting point is the same: understand the audience, define the deliverables and agree how the work will be reviewed. Clear English, documented requirements and an agreed communication process support remote collaboration.",
+        "Technical articles, SEO website copy, professional websites, CRM interfaces and digital brand messaging.",
+        "Research communication, statistical analysis, forecasting, analytical reporting and data visualisation.",
+        "Research-based explainers, technical documentation and content that makes software, AI and data subjects accessible."
+      ]
+    },
+    "writing": {
+      "title": "Technical Content Writing Services | Soumi Ganguly",
+      "desc": "Research-led technical writing for software teams, publishers and businesses. Explore documentation, technical articles and writing samples by Soumi Ganguly.",
+      "intro": "Hire Soumi Ganguly, a freelance technical content writer in India, for documentation, research reports, academic writing support and SEO content. Working remotely with clients in India, the UK, the USA and beyond.",
+      "faqs": [
+        [
+          "Who can hire Soumi Ganguly for technical content writing?",
+          "Businesses, software teams, publishers, researchers and professionals can hire Soumi Ganguly for technical content writing. She is based in India, has 4+ years of technical content writing experience and welcomes remote briefs from India, the UK, the USA and other international markets."
+        ],
+        [
+          "What does your technical writing service include?",
+          "Services include research-based technology articles, AI and data science explainers, technical documentation, requirements specifications, SEO website content, research reports and presentations. Scope and review stages are agreed for each brief."
+        ],
+        [
+          "Do you offer academic writing and assignment support?",
+          "Yes. Support includes assignment planning, outlines, draft feedback, editing, referencing guidance, literature review organisation and explanation of research methods. The work helps you develop your own draft and follow your institution’s academic requirements."
+        ],
+        [
+          "Can you connect research writing with data analysis?",
+          "Yes. Depending on the brief, I can support Python, R, IBM SPSS, Excel, Power BI or Tableau analysis and help explain the methodology, visualisations, findings and limitations in a structured report."
+        ],
+        [
+          "Where can I view your writing samples?",
+          "Full research reports and presentations appear in the Writing Samples section on this page. The separate Articles & Publications page links to published articles and their original sources."
+        ],
+        [
+          "How do I request a writing project from India or abroad?",
+          "Use the writing enquiry button or contact form. Include your subject, audience, deliverables, required format or word count, available material, referencing style if relevant, deadline and time zone. I review the brief before we agree scope and next steps."
+        ],
+        [
+          "How much does a freelance technical writer cost?",
+          "Cost depends on the scope: subject complexity, length, depth of research, number of revisions and deadline. Share your brief on the contact page and the scope and quote can be discussed before work begins."
+        ],
+        [
+          "What is technical documentation?",
+          "Technical documentation explains how a product, system or process works or how to use it. Examples include user guides, how-to articles, process documentation and reference material."
+        ],
+        [
+          "Can you write SEO-friendly technical blog posts?",
+          "Yes. Articles can be structured around search intent, clear headings and accurate terminology so that they are useful to readers and easy for search engines to understand."
+        ],
+        [
+          "What do you need from me to start a technical writing project?",
+          "Send the audience, purpose, subject matter, any source material, preferred tone, length and deadline. A clearer brief means fewer revisions."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "Technical content & SEO articles",
+          "text": "Research-based explainers, tutorials and website content covering software, AI, machine learning, data science and digital transformation.",
+          "bullets": []
+        },
+        {
+          "title": "Technical documentation & business reports",
+          "text": "Requirements specifications, structured documentation, business cases and analytical reports that connect technical detail with the reader’s needs.",
+          "bullets": []
+        },
+        {
+          "title": "Research reports & communication",
+          "text": "Evidence-led reports, research summaries and presentations, with clear methodology, source attribution and interpretation of findings.",
+          "bullets": []
+        },
+        {
+          "title": "Academic writing & assignment support",
+          "text": "Assignment planning, outline development, feedback on your draft, editing and referencing guidance to help you develop your own academic work.",
+          "bullets": []
+        },
+        {
+          "title": "Literature review & methodology support",
+          "text": "Support with organising literature, comparing sources, articulating research questions and explaining an appropriate methodological approach.",
+          "bullets": []
+        },
+        {
+          "title": "Data analysis & findings presentation",
+          "text": "Python, R, IBM SPSS, Excel, Power BI and Tableau analysis, connected to clearly explained charts, statistical findings and analytical reporting.",
+          "bullets": []
+        },
+        {
+          "title": "Machine Learning for Online Banking Fraud Detection",
+          "text": "Research writing on transaction fraud detection, data preparation, classifier comparison, evaluation metrics and deployment considerations.",
+          "bullets": []
+        },
+        {
+          "title": "RegTech: AI and Blockchain for Financial Compliance",
+          "text": "Technical research exploring AI and blockchain for financial compliance, system design and risk monitoring.",
+          "bullets": []
+        },
+        {
+          "title": "Heart Disease Risk Prediction with Machine Learning",
+          "text": "Research writing covering clinical and lifestyle predictors, data preprocessing and comparison of machine learning classifiers.",
+          "bullets": []
+        },
+        {
+          "title": "Efficiency Analysis of European Cities in the Airbnb Market",
+          "text": "Research report examining the efficiency of European cities in the Airbnb market.",
+          "bullets": []
+        },
+        {
+          "title": "Cardiovascular Risk Assessment Using Wearable Data",
+          "text": "A Python-based analytical report examining physiological health indicators, cardiovascular risk, statistical analysis and data visualisation.",
+          "bullets": []
+        },
+        {
+          "title": "Education Expenditure and School Outcomes in Delhi",
+          "text": "Research writing on public education spending in Delhi, school-level outcomes, quantitative analysis and policy interpretation.",
+          "bullets": []
+        },
+        {
+          "title": "The Economic Value of Women’s Unpaid Care Work in India",
+          "text": "Research framing and literature review exploring time-use evidence, unpaid domestic and care work, valuation approaches and GDP measurement.",
+          "bullets": []
+        },
+        {
+          "title": "Online Reviews and Purchase Decisions in Spain",
+          "text": "Research writing on how online reviews influence purchasing among Gen Z and younger millennials in Spain’s digital retail sector.",
+          "bullets": []
+        },
+        {
+          "title": "Fake News Detection Using Hybrid NLP and Machine Learning",
+          "text": "Technical research on hybrid natural language processing and machine learning approaches to fake news detection.",
+          "bullets": []
+        },
+        {
+          "title": "Airflow and Drag Resistance in Bikepacking Bag Configurations",
+          "text": "Computational simulation report examining airflow and drag resistance across bikepacking bag configurations.",
+          "bullets": []
+        },
+        {
+          "title": "Synthesis of New Polymers and Rings",
+          "text": "Scientific research report on polymer synthesis and ring structures.",
+          "bullets": []
+        },
+        {
+          "title": "Fashion Image Classification: A Comparative Study",
+          "text": "Comparative technical study of deep learning approaches to fashion image classification.",
+          "bullets": []
+        },
+        {
+          "title": "Great Bubble Barrier Feasibility in U.S. Waterways",
+          "text": "Feasibility report exploring Great Bubble Barrier implementation in U.S. waterways.",
+          "bullets": []
+        },
+        {
+          "title": "AI and Police Practice: Russia and Britain",
+          "text": "Critical comparative research on Russian and British policing in the context of recent AI developments.",
+          "bullets": []
+        },
+        {
+          "title": "Airbnb Listing Activity and Structures",
+          "text": "Computational report on predicting listing activity and identifying listing structures using supervised and unsupervised learning.",
+          "bullets": []
+        },
+        {
+          "title": "Consumer Attitudes and Digital Media Technology Adoption",
+          "text": "Research writing examining attitude factors associated with adopting new technology on digital media platforms.",
+          "bullets": []
+        },
+        {
+          "title": "Real-Time Object Detection for Autonomous Vehicles",
+          "text": "Technical research examining accuracy, speed and robustness in deep learning object detection for dynamic driving environments.",
+          "bullets": []
+        },
+        {
+          "title": "German Traffic Sign Recognition with Deep CNNs",
+          "text": "Technical report on German traffic sign recognition using deep convolutional neural networks.",
+          "bullets": []
+        },
+        {
+          "title": "Mortality Rate Prediction Using Machine Learning",
+          "text": "Research report on predicting and analysing mortality rates associated with leading diseases using machine learning.",
+          "bullets": []
+        },
+        {
+          "title": "Synthesis of New Polymers and Rings: Presentation",
+          "text": "Presentation of research into new polymers and ring structures.",
+          "bullets": []
+        },
+        {
+          "title": "Lecanemab Cost-Effectiveness in Sweden",
+          "text": "Research presentation evaluating lecanemab for early Alzheimer’s disease in Sweden.",
+          "bullets": []
+        },
+        {
+          "title": "Sustainable Fishery Management in Odisha",
+          "text": "Presentation examining sustainable fishery management and coastal livelihoods in Odisha.",
+          "bullets": []
+        },
+        {
+          "title": "CRT and TORS for HPV-Associated Oropharyngeal Cancer",
+          "text": "Presentation comparing the cost-effectiveness of CRT and TORS for HPV-associated oropharyngeal cancer.",
+          "bullets": []
+        },
+        {
+          "title": "What we can develop",
+          "text": "Businesses, researchers, publishers and students in India and international markets. Academic support focuses on developing your own work, following the requirements of your institution.",
+          "bullets": [
+            "Technical articles, AI explainers and SEO content",
+            "Documentation, requirements and business reports",
+            "Research reports, literature-review support and slide presentations",
+            "Assignment planning, draft editing and citation support for students"
+          ]
+        },
+        {
+          "title": "What you receive",
+          "text": "The subject, audience, length, sources and review rounds are agreed before writing begins.",
+          "bullets": [
+            "An agreed outline and research approach",
+            "Audience-focused draft with source attribution",
+            "Technical review, editing and agreed revisions"
+          ]
+        },
+        {
+          "title": "How the work progresses",
+          "text": "We start with the reader, purpose and subject matter. I research the topic, agree the structure, develop the draft and refine it against your feedback.",
+          "bullets": [
+            "Google Docs",
+            "Microsoft Word",
+            "Grammarly",
+            "Markdown",
+            "Zotero",
+            "WordPress"
+          ]
+        }
+      ],
+      "points": [
+        "Research-based articles and technology explainers",
+        "Technical documentation and structured reports",
+        "SEO-focused website content",
+        "Research reports, presentations and academic draft support"
+      ],
+      "paragraphs": [
+        "I’m Soumi Ganguly, a freelance technical content writer based in India, with 4+ years of experience in research-led writing.",
+        "I help businesses communicate technology and support researchers and students with structured reports, research communication and academic draft development. My work spans AI, data science, healthcare analytics, business, economics and public policy.",
+        "Whether you need a technical article, documentation, a research report or guidance on an academic assignment draft, we agree the purpose, sources, deliverables and review stages before starting. Remote enquiries are welcome from India, the UK, the USA and other international markets."
+      ]
+    },
+    "digital-marketing": {
+      "title": "Digital Marketing & SEO Content Services | Soumi Ganguly",
+      "desc": "Digital marketing support combining audience research, SEO content, campaign planning and performance review for businesses and professionals.",
+      "intro": "SEO content, editorial strategy and campaign writing that address your audience’s questions and connect your digital presence with your business goals.",
+      "faqs": [
+        [
+          "Which digital marketing services do you offer?",
+          "I offer SEO-focused website copy, content strategy, editorial planning, articles and digital campaign content support. The brief is shaped around the audience, search intent and business goals."
+        ],
+        [
+          "Which tools are relevant to a digital marketing brief?",
+          "Depending on the scope and available accounts, digital marketing may use Google Analytics 4, Google Search Console, Google Ads, Meta Business Suite and WordPress. Tool selection follows the actual reporting and content requirements."
+        ],
+        [
+          "Can you write technical marketing content?",
+          "Yes. My technical writing background supports research-led content for software, AI, data and other technology subjects. The content explains the topic clearly while addressing the audience’s questions."
+        ],
+        [
+          "What is SEO content writing?",
+          "SEO content writing creates pages and articles that answer what people search for, using a clear structure, relevant terms and accurate information so both readers and search engines can understand the page."
+        ],
+        [
+          "How is SEO content different from social media content?",
+          "SEO content is built to be found through search and stays useful over time. Social content is built for feeds and conversation and is usually shorter-lived. A plan often uses both."
+        ],
+        [
+          "What goes into an editorial plan?",
+          "An editorial plan lists audience, topics, search intent, formats, publishing dates and review steps, so content is produced consistently instead of ad hoc."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "What we can develop",
+          "text": "Businesses and professionals seeking clearer communication and a consistent content direction.",
+          "bullets": [
+            "SEO content and website copy",
+            "Editorial planning and campaign content",
+            "Content review and analytical reporting"
+          ]
+        },
+        {
+          "title": "What you receive",
+          "text": "The audience, channels, content calendar and review stages are agreed before writing begins.",
+          "bullets": [
+            "Audience and content-direction brief",
+            "A practical editorial plan and agreed copy",
+            "Content recommendations and a reporting approach"
+          ]
+        },
+        {
+          "title": "How the work progresses",
+          "text": "We establish your audience, message and channels, research content needs, develop an editorial plan and refine the agreed material.",
+          "bullets": [
+            "Google Analytics 4",
+            "Google Search Console",
+            "Google Ads",
+            "Meta Business Suite",
+            "WordPress"
+          ]
+        }
+      ],
+      "points": [
+        "SEO-oriented content",
+        "Content strategy and topic planning",
+        "Search-focused writing",
+        "Website content and optimisation",
+        "Digital campaign content support",
+        "Analytics-driven content decisions",
+        "Content strategy and editorial plan",
+        "Search-focused website copy",
+        "Articles and campaign content",
+        "Content review and recommendations"
+      ],
+      "paragraphs": [
+        "I combine technical writing, SEO content and an analytical perspective to help you communicate more clearly online. Editorial plans, website copy and campaign content are developed around search intent, audience questions and your business goals."
+      ]
+    },
+    "resume": {
+      "title": "Resume — Technical Writer & Data Analyst | Soumi Ganguly",
+      "desc": "View Soumi Ganguly’s experience and skills in technical writing, data analytics, software and digital services.",
+      "intro": "A concise professional overview of Soumi Ganguly’s technical writing, analytics and development expertise, supported by her experience, education and software skills.",
+      "faqs": [],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "technical-writing": {
+      "title": "Technical Writing Services & Documentation | Soumi Ganguly",
+      "desc": "Technical documentation, software guides, API content, SaaS articles and research-led technology writing by Soumi Ganguly.",
+      "intro": "",
+      "faqs": [],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "academic-research-support": {
+      "title": "Academic Research & Editing Support | Soumi Ganguly",
+      "desc": "Academic research guidance, literature organisation, editing and analytical support for students and researchers in India and internationally.",
+      "intro": "Discuss your assignment brief, assessment criteria, topic, draft and deadline to identify the support you need. Guidance focuses on understanding the task, organising evidence, strengthening academic arguments and improving your own writing.",
+      "faqs": [
+        [
+          "Can you help with my assignment?",
+          "Yes. Share the brief and your current work to discuss planning, feedback, editing, referencing or analytical guidance. You remain responsible for authorship and submission, and for following your institution’s academic-integrity rules."
+        ],
+        [
+          "Do you support international students?",
+          "Remote enquiries are welcome from students in India, the UK, the USA and other countries. Include your university requirements, time zone and deadline."
+        ],
+        [
+          "Which referencing styles can you help with?",
+          "Harvard and APA referencing are covered, including checking in-text citations and reference lists against the style your university requires."
+        ],
+        [
+          "Is this the same as having my assignment written for me?",
+          "No. Support is guidance, feedback and editing on your own work. You remain responsible for authorship and for following your institution’s academic-integrity policy."
+        ],
+        [
+          "How do I get started?",
+          "Use the contact page or email contact@soumiganguly.com with your topic, brief, draft and deadline."
+        ],
+        [
+          "Can you help me plan a research question?",
+          "Yes. You can discuss narrowing a topic into a focused, answerable research question and choosing evidence that fits it."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "Share your brief",
+          "text": "Send the topic, assessment requirements, any draft or notes and your deadline.",
+          "bullets": []
+        },
+        {
+          "title": "Agree the scope",
+          "text": "Scope and availability are discussed before work begins, so you know what support to expect.",
+          "bullets": []
+        },
+        {
+          "title": "Receive guidance",
+          "text": "Get planning help, feedback, editing or referencing support aimed at strengthening your own work.",
+          "bullets": []
+        }
+      ],
+      "points": [
+        "Assignment planning and feedback on your own draft",
+        "Research question development and literature-search guidance",
+        "Academic editing, proofreading and Harvard/APA referencing",
+        "Support with research reports, presentations and evidence-based analysis",
+        "Guidance on organising evidence and strengthening arguments",
+        "Your topic and the assignment brief",
+        "Assessment criteria or marking rubric",
+        "Your draft, notes or sources so far",
+        "Referencing style (for example Harvard or APA)",
+        "Deadline and your time zone"
+      ],
+      "paragraphs": [
+        "Support starts with your brief: what the task asks, how it is assessed and what evidence you already have. From there the focus is on planning, structure, evidence and clear writing in your own words."
+      ]
+    },
+    "services": {
+      "title": "Technical Writing, Data Analytics, Web & CRM Services | Soumi Ganguly",
+      "desc": "Explore technical writing, data analytics, AI, websites, custom CRM, SEO and social media branding services from Soumi Ganguly.",
+      "intro": "Technical writing, data analytics, websites, custom CRM and digital branding, brought together around your audience, workflow and project requirements.",
+      "faqs": [
+        [
+          "Who is Soumi Ganguly and what technical content does she write?",
+          "I am Soumi Ganguly, a technical content writer with more than four years of experience. I write research-based technology articles, AI and data science explainers, technical documentation, SEO content and analytical reports. Each brief is shaped around its audience and purpose."
+        ],
+        [
+          "Can you combine writing with data analysis?",
+          "Yes. My work combines Python, R, SQL, Power BI, Tableau, Excel and IBM SPSS with statistical analysis, visualisation and evidence-based reporting."
+        ],
+        [
+          "Do you work with international clients?",
+          "I welcome remote enquiries from businesses, recruiters, researchers and universities in the UK, USA and other international markets. Scope, communication and deadlines are agreed at the start."
+        ],
+        [
+          "Do you develop websites and customised CRM systems?",
+          "Yes. I offer website development, web application development and customised CRM solutions, alongside digital marketing and social media branding services."
+        ],
+        [
+          "How can we start a project?",
+          "Use the contact form or email with your project goal, audience, deliverables and timeline. I review the requirements so we can agree the scope, communication and next steps."
+        ],
+        [
+          "Which service should I start with?",
+          "Start with the one closest to your outcome: technical writing for articles and documentation, data analytics for evidence and reports, web development for a site or app, CRM for customer tracking, or academic support for research projects. If unsure, describe your goal on the contact page."
+        ],
+        [
+          "Can I combine services in one project?",
+          "Yes. Writing, analytics and web development often work together, for example a data report with a dashboard and a supporting web page. The scope is agreed before work begins."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "student-data-analysis": {
+      "title": "SPSS, R & Python Research Analysis Support | Soumi Ganguly",
+      "desc": "Research data analysis support using SPSS, R, Python and Excel: data preparation, statistical analysis, visualisation and interpretation.",
+      "intro": "Discuss data cleaning, descriptive statistics, reliability assessment, hypothesis testing, regression, visualisation and model evaluation. Methods should match the research question, measurement scales, sampling design and assumptions; significant results cannot be promised.",
+      "faqs": [
+        [
+          "Which tools can I discuss?",
+          "SPSS, R, Python, Excel, Tableau and Power BI are included in the portfolio. Share your required software and method when contacting Soumi."
+        ],
+        [
+          "Can you guarantee statistically significant findings?",
+          "No. Findings depend on the data and appropriate analysis. Support focuses on accurate methods, transparent reporting and defensible interpretation."
+        ],
+        [
+          "What data format should I send?",
+          "Send the dataset in the format you have, for example an Excel or CSV file or an SPSS file, along with a short description of each variable."
+        ],
+        [
+          "Will you explain the results to me?",
+          "Yes. Interpretation of SPSS, R or Python output is part of the support, so you can explain the findings in your own report."
+        ],
+        [
+          "I only need charts. Is that possible?",
+          "Yes. You can ask for readable research visualisations on their own. Share the data and the message each chart should carry."
+        ],
+        [
+          "Do you offer SPSS help for dissertation data analysis?",
+          "Yes. SPSS support covers checking your dataset, choosing methods that suit the research question, running the tests and explaining the output so you can report the results yourself."
+        ],
+        [
+          "Which statistical tests can you guide me on?",
+          "Common tests include t-tests, chi-square tests, correlation, regression and reliability analysis, alongside descriptive statistics and visualisation. The right test depends on your variables and assumptions."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "Share your question and data",
+          "text": "Send the research question, the dataset and what your university expects.",
+          "bullets": []
+        },
+        {
+          "title": "Agree the method",
+          "text": "Scope and availability are discussed first; the method must fit your variables and assumptions.",
+          "bullets": []
+        },
+        {
+          "title": "Review the output together",
+          "text": "Get readable results and a clear explanation of what they do and do not show.",
+          "bullets": []
+        }
+      ],
+      "points": [
+        "Dataset checks, missing-data review and variable preparation",
+        "Descriptive statistics and readable research visualisations",
+        "Reliability testing, correlations and regression guidance",
+        "Interpretation of SPSS, R or Python output for research reporting",
+        "Your research question and aims",
+        "The dataset (for example Excel, CSV or SPSS file) and a short description of the variables",
+        "The software and method you are expected to use",
+        "Your draft results section, if you have one",
+        "Deadline and your time zone"
+      ],
+      "paragraphs": [
+        "Good analysis starts with the right method for the question, the variables and the sampling design. Support focuses on accurate methods, transparent reporting and defensible interpretation."
+      ]
+    },
+    "contact": {
+      "title": "Contact Soumi Ganguly for a Project | Soumi Ganguly",
+      "desc": "Discuss a technical writing, data analytics, website or CRM project with Soumi Ganguly. Enquire by WhatsApp or contact form.",
+      "intro": "Discuss a technical writing, analytics, development or branding project with Soumi Ganguly. Remote enquiries are welcome from the UK, USA and other international markets.",
+      "faqs": [
+        [
+          "What should I include in my enquiry?",
+          "Share your goal, who the work is for, the deliverables you expect, your timeline and any existing material. A clear brief helps the scope be agreed quickly."
+        ],
+        [
+          "Which countries do you work with?",
+          "Remote enquiries are welcome from India, the UK, the USA and other international markets."
+        ],
+        [
+          "Can I discuss a research or academic project?",
+          "Yes. Academic writing support, research reports and data analysis enquiries are welcome. Authorship and submission remain with you."
+        ],
+        [
+          "How can I reach Soumi directly?",
+          "By email at contact@soumiganguly.com, or through the profiles listed on this page (Medium, Muck Rack, GitHub and LinkedIn)."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "social-branding": {
+      "title": "Social Media Branding & Content | Soumi Ganguly",
+      "desc": "Social media branding, profile messaging, content themes and editorial planning for professionals and businesses.",
+      "intro": "Create a recognisable brand voice through social profile copy, content pillars, captions and creative direction, consistently expressed across your digital channels.",
+      "faqs": [
+        [
+          "What does your social media branding service include?",
+          "Social media branding includes brand voice, profile copy, content pillars, post planning, captions and guidance on visual consistency. Deliverables are agreed around the platforms, audience and communication goals."
+        ],
+        [
+          "Which tools support social content planning?",
+          "Canva can support creative production, Meta Business Suite can support Meta platform publishing, and Buffer can support scheduling. The agreed workflow determines which tools and accounts are needed."
+        ],
+        [
+          "Can social branding align with my website content?",
+          "Yes. Brand messaging, website copy and social content can follow the same voice and content direction, helping people recognise your business across its digital channels."
+        ],
+        [
+          "What is a content pillar?",
+          "A content pillar is a core theme your brand returns to regularly, such as education, behind-the-scenes or customer stories. Pillars keep posts consistent and make planning easier."
+        ],
+        [
+          "How often should a small business post on social media?",
+          "It depends on your capacity. Consistency matters more than volume, so the plan should be manageable enough to keep up, with a schedule agreed around your platforms and audience."
+        ],
+        [
+          "What is a brand voice?",
+          "Brand voice is the personality and tone of your messages, for example warm, expert or playful. A defined voice makes posts, captions and replies feel like they come from the same brand."
+        ]
+      ],
+      "topics": [
+        {
+          "title": "What we can develop",
+          "text": "Independent professionals and businesses building a recognisable social presence.",
+          "bullets": [
+            "Brand voice and profile messaging",
+            "Content pillars, post copy and calendars",
+            "Consistent social communication"
+          ]
+        },
+        {
+          "title": "What you receive",
+          "text": "Brand voice, content pillars, post volume and review stages are agreed before creative work begins.",
+          "bullets": [
+            "A brand-message and voice guide",
+            "An agreed content calendar and post copy",
+            "Creative direction and profile-content recommendations"
+          ]
+        },
+        {
+          "title": "How the work progresses",
+          "text": "We clarify how you want to be understood, define your content pillars and tone, then develop a manageable publishing plan and consistent messages.",
+          "bullets": [
+            "Canva",
+            "Meta Business Suite",
+            "Buffer"
+          ]
+        }
+      ],
+      "points": [
+        "Brand voice and messaging",
+        "Social content direction",
+        "Post and content planning",
+        "Visual consistency guidance",
+        "Digital identity",
+        "Social content strategy",
+        "Brand messaging guide",
+        "Content pillars and calendar",
+        "Post copy and creative direction",
+        "Social profile content"
+      ],
+      "paragraphs": [
+        "I help turn your brand message into a coherent social presence through profile copy, content pillars, post planning and creative direction. Each brief connects your voice, visual consistency and publishing approach with the audience you want to reach."
+      ]
+    },
+    "glossary": {
+      "title": "Technical Writing, AI & Data Analytics Glossary | Soumi Ganguly",
+      "desc": "Understand technical writing, machine learning, data analytics, SEO, CRM and web development terms with a practical glossary.",
+      "intro": "29 short definitions covering technical writing, data analytics, statistics, SEO, AI search and web development, each linked to the related service.",
+      "faqs": [],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "projects": {
+      "title": "Data Science, Websites & Software Projects | Soumi Ganguly",
+      "desc": "Explore technical writing, Python, machine learning, dashboards, CRM, websites and other portfolio projects by Soumi Ganguly.",
+      "intro": "Explore data analytics, machine learning, forecasting and web development projects, with technical context, selected tools and public GitHub repositories.",
+      "faqs": [
+        [
+          "What kinds of projects are shown here?",
+          "Data analytics, machine learning, forecasting and web development projects, with the tools used and a link to the public repository for each."
+        ],
+        [
+          "Can I see the code?",
+          "Yes. Each project links to its public GitHub repository, and many include notebook output so you can follow the method."
+        ],
+        [
+          "Can I commission similar work?",
+          "Yes. Describe your goal and data on the contact page and the scope can be discussed before work begins."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    },
+    "": {
+      "title": "Technical Content Writer, Data Analytics & Web Development | Soumi Ganguly",
+      "desc": "Soumi Ganguly offers technical writing, research documentation, Python and SPSS data analytics, custom CRM and website development for clients in India and worldwide.",
+      "intro": "",
+      "faqs": [
+        [
+          "Who is Soumi Ganguly and what technical content does she write?",
+          "I am Soumi Ganguly, a technical content writer with more than four years of experience. I write research-based technology articles, AI and data science explainers, technical documentation, SEO content and analytical reports. Each brief is shaped around its audience and purpose."
+        ],
+        [
+          "Can you combine writing with data analysis?",
+          "Yes. My work combines Python, R, SQL, Power BI, Tableau, Excel and IBM SPSS with statistical analysis, visualisation and evidence-based reporting."
+        ],
+        [
+          "Do you work with international clients?",
+          "I welcome remote enquiries from businesses, recruiters, researchers and universities in the UK, USA and other international markets. Scope, communication and deadlines are agreed at the start."
+        ],
+        [
+          "Do you develop websites and customised CRM systems?",
+          "Yes. I offer website development, web application development and customised CRM solutions, alongside digital marketing and social media branding services."
+        ],
+        [
+          "How can we start a project?",
+          "Use the contact form or email with your project goal, audience, deliverables and timeline. I review the requirements so we can agree the scope, communication and next steps."
+        ],
+        [
+          "Is Soumi Ganguly available as a freelance technical writer for international clients?",
+          "Yes. Soumi works remotely with clients in India and abroad, mainly in English, with Bengali and Hindi also available. Share your brief, audience and deadline through the contact page."
+        ],
+        [
+          "What is the difference between technical content writing and general content writing?",
+          "Technical content writing explains specialised subjects such as software, data, engineering or research accurately for a defined audience, so it needs subject research and precise terminology. General content writing covers broader topics for a wide readership."
+        ],
+        [
+          "What technical writing deliverables can I ask for?",
+          "Technical articles and blog posts, documentation, research reports, SEO content and academic writing support. The exact deliverables, length and review rounds are agreed before work begins."
+        ],
+        [
+          "Which tools does Soumi use for data analysis?",
+          "Python, R, SQL, Power BI, Tableau, IBM SPSS and Excel, chosen to suit your data, your audience and the reporting tools you already use."
+        ]
+      ],
+      "topics": [],
+      "points": [],
+      "paragraphs": []
+    }
+  }
+}
