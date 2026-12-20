@@ -27,6 +27,12 @@ class Feeds(unittest.TestCase):
         example="""<h2><a href="/znetarticle/article/">A new publication</a></h2>By Mahesh Ganguly, Soumi Ganguly October 30, 2026"""
         with patch.object(f,'fetch',return_value=example):
             self.assertEqual(next(f.profile(f.ZNET))['coauthor'],'Mahesh Ganguly')
+    def test_author_feed_and_fallback(self):
+        feed='<rss><channel><item><title>Example</title><link>https://znetwork.org/znetarticle/example/</link><pubDate>Fri, 30 Oct 2026 15:27:40 +0000</pubDate><creator>Mahesh Ganguly</creator></item></channel></rss><script>analytics</script>'
+        with patch.object(f,'fetch',return_value=feed):
+            self.assertEqual(f.znetwork()[0]['coauthor'],'Mahesh Ganguly')
+        with patch.object(f,'fetch',side_effect=[OSError(),'<h2><a href="/znetarticle/example/">Long headline</a></h2>By Soumi Ganguly October 30, 2026']):
+            self.assertEqual(f.znetwork()[0]['title'],'Long headline')
     def test_byline(self):
         example="""<rss><channel><item><title>New publication</title><author>Mahesh Ganguly and Soumi Ganguly</author>
         <link>https://www.hindustantimes.com/ht-insight/story.html</link><pubDate>2026-11-15</pubDate></item></channel></rss>"""

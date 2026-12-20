@@ -144,6 +144,33 @@ def save(name,items):
     tmp=dest.with_suffix('.tmp')
     tmp.write_text(json.dumps(items,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     tmp.replace(dest)
+def znetwork():
+    # A contributor feed can list the first co-author as its sole dc:creator.
+    # Accept only the exact author feed and canonical ZNetwork article paths.
+    try:
+        endpoint=ZNET+'feed/'
+        raw=fetch(endpoint)
+        if '<!DOCTYPE' in raw.upper():raise ValueError('Unexpected XML declaration')
+        # A host analytics snippet sometimes follows the closing RSS tag.
+        content,end,_=raw.partition('</rss>')
+        channel=ET.fromstring(content+end).find('channel')
+        self_link=next((x.get('href') for x in channel if x.get('rel')=='self'),None)
+        if self_link and self_link.rstrip('/')!=endpoint.rstrip('/'):raise ValueError('Different author feed')
+        posts=[]
+        for item in channel.findall('item'):
+            title=html.unescape(item.findtext('title','')).strip()
+            url=clean(item.findtext('link','').strip())
+            date=normal_date(item.findtext('pubDate'))
+            if not title or not date or not url.startswith('https://znetwork.org/znetarticle/'):continue
+            article=dict(title=title,url=url,source='ZNetwork',date=date)
+            if any((x.text or '').strip()=='Mahesh Ganguly' for x in item if x.tag.endswith('creator')):
+                article['coauthor']='Mahesh Ganguly'
+            posts.append(article)
+        if posts:return posts
+    except (ValueError,ET.ParseError,TypeError,AttributeError,OSError):
+        pass
+    return list(profile(ZNET))
+
 def ht_insight():
     """Match an established pair of co-authors, never an isolated name in body copy."""
     raw=fetch(HT)
@@ -162,7 +189,7 @@ def ht_insight():
 def refresh():
     def read(name):return json.loads((DATA/(name+'.json')).read_text())
     found=[]
-    jobs={'GitHub':repositories,'Medium':medium,'HT Insight':ht_insight,'ZNetwork':lambda:profile(ZNET),'Muck Rack':lambda:profile(MUCK)}
+    jobs={'GitHub':repositories,'Medium':medium,'HT Insight':ht_insight,'ZNetwork':znetwork,'Muck Rack':lambda:profile(MUCK)}
     with ThreadPoolExecutor(max_workers=4) as pool:
         futures={k:pool.submit(lambda fn:list(fn()),fn) for k,fn in jobs.items()}
         for k,v in futures.items():
