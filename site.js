@@ -110,6 +110,34 @@
       location.href = 'mailto:contact@soumiganguly.com?subject='+encodeURIComponent('Portfolio enquiry — '+data.service)+'&body='+encodeURIComponent(body);
     };
   }
+  const demo = $('.sales-demo');
+  if (demo) {
+    const orders = { east: [[100,80000],[120,74400]], west: [[100,80000],[100,84000]] };
+    const region = $('select',demo);
+    const rupees = value => '₹' + value.toLocaleString('en-IN', {maximumFractionDigits:2});
+    const change = (from,to) => {
+      const delta = (to/from - 1)*100;
+      if (delta === 0) return 'stayed flat';
+      return (delta > 0 ? 'rose' : 'fell') + ' by ' + Number(Math.abs(delta).toFixed(1)) + '%';
+    };
+    const update = () => {
+      const values = region.value === 'all'
+        ? orders.east.map((row,i)=>row.map((n,j)=>n+orders.west[i][j]))
+        : orders[region.value];
+      demo.querySelectorAll('tbody tr').forEach((row,i) => {
+        const [count,sales] = values[i];
+        row.cells[1].textContent = count;
+        row.cells[2].textContent = rupees(sales/count);
+        row.cells[3].textContent = rupees(sales);
+      });
+      const [[a,b],[c,d]] = values;
+      $('[role=status]',demo).textContent = region.selectedOptions[0].textContent +
+        ' · Orders ' + change(a,c) + ' and revenue ' + change(b,d) + '.';
+    };
+    $('label',demo).hidden = false;
+    region.onchange = update;
+    update();
+  }
   const reader = $('.pdf-reader');
   if (!reader) return;
   const local = path => new URL(path,root).href;
@@ -155,7 +183,8 @@
     input.onchange=()=>paint(Number.isInteger(input.valueAsNumber)?input.valueAsNumber:current);
     let width=paper.clientWidth;
     new ResizeObserver(()=>{if(paper.clientWidth!==width){width=paper.clientWidth;paint(current);}}).observe(paper);
-    await paint(1);
+    const start = Number(new URLSearchParams(location.search).get('page'));
+    await paint(Number.isSafeInteger(start) && start > 0 && start <= pdf.numPages ? start : 1);
   }
   showPDF().catch(fail);
 })();

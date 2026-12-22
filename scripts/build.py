@@ -3,6 +3,7 @@ import datetime, json, re, shutil, sys
 from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit, quote
+from editorial import META, READING, LEADS, SAMPLES, CASES, REPO_LINKS
 from design import icon, portrait
 from feeds import merge_articles, safe_url
 
@@ -77,13 +78,108 @@ def footer(route):
     <div><b>Explore</b>{navlinks(['projects','articles','writing','services','glossary'])}</div>
     <div><b>Connect</b>{navlinks(['contact','international-services'])}{a(links['Muck Rack'],'Muck Rack')}{a(links['WhatsApp'],'WhatsApp')}<button class="guide-open">Portfolio assistant</button></div>
     </div><div class="copyright">© {datetime.date.today().year} Soumi Ganguly <a href="#main">Back to top</a></div></div></footer>'''
+def breadcrumbs(route, name):
+    trail=[('','Home')]
+    if route.startswith('articles/'):trail.append(('articles','Articles'))
+    elif route.startswith('projects/'):trail.append(('projects','Projects'))
+    elif route.startswith('samples/'):trail.append(('writing','Technical writing'))
+    elif route in slugs.values():trail.append(('services','Services'))
+    trail.append((route,name))
+    return {'@type':'BreadcrumbList', '@id':domain+'/'+route+'/#breadcrumbs',
+            'itemListElement':[{'@type':'ListItem','position':i,'name':label,'item':domain+'/'+(slug+'/' if slug else '')} for i,(slug,label) in enumerate(trail,1)]}
+
+def itemlist(items):
+    return {'@type':'ItemList','itemListElement':[
+        {'@type':'ListItem','position':i,'name':label,'url':url if url.startswith('https://') else domain+'/'+url+'/'}
+        for i,(url,label) in enumerate(items,1)]}
+
+def graph(route,title,url,desc,image,profile,schema):
+    person={'@id':domain+'/#person'}
+    site={'@type':'WebSite','@id':domain+'/#website','url':domain+'/','name':'Soumi Ganguly','publisher':person}
+    kind={'about':'ProfilePage','projects':'CollectionPage','articles':'CollectionPage','contact':'ContactPage'}.get(route,'WebPage')
+    page_info={'@type':kind,'@id':url+'#page','name':title,'url':url,'description':desc,'isPartOf':{'@id':site['@id']},'inLanguage':'en','image':domain+'/'+image.lstrip('/')}
+    nodes=[site,profile,page_info]
+    if route:
+        crumb=breadcrumbs(route,names.get(route,title))
+        nodes.append(crumb)
+        page_info['breadcrumb']={'@id':crumb['@id']}
+    if route in ('','about'):page_info['mainEntity']=person
+    if route in slugs.values():
+        schema={'@type':'Service','name':names[route],'serviceType':title,'provider':person,'description':desc}
+    if schema:
+        entity=dict(schema,**{'@id':url+'#work','url':url,'mainEntityOfPage':{'@id':url+'#page'}})
+        if entity['@type'] in ('Article','CreativeWork','SoftwareSourceCode'):
+            entity.setdefault('author',person)
+            entity.update(image=page_info['image'],description=desc)
+        nodes.append(entity)
+        page_info['mainEntity']={'@id':entity['@id']}
+    return {'@context':'https://schema.org','@graph':nodes}
+
+def linkset(items):
+    return '<div class="links contextual">'+join(a(url,e(text),'line-link') for url,text in items)+'</div>'
+
+def related(items,heading_text='Related work'):
+    return '<aside class="related"><h2>'+e(heading_text)+'</h2>'+linkset(items)+'</aside>'
+
+def case_study(key):
+    if key not in CASES:return ''
+    question,intro,method,interpretation,to,link=CASES[key]
+    if to.startswith('projects/') and to not in routes:to,link='projects','Explore all projects'
+    html=f'<div class="case-note"><div class="kicker">Project notes</div><h2>{e(question)}</h2><p class="lead">{e(intro)}</p><div class="two-notes"><div><h3>How it works</h3><p>{e(method)}</p></div><div><h3>Reading the results</h3><p>{e(interpretation)}</p></div></div></div>'
+    if key=='work-real-time-object-detection':
+        html+='<div class="case-note evidence"><h2>Reading the bounding boxes</h2><p>These examples come from my related research report on autonomous vehicles. The number beside each label is a score for that prediction. A single frame cannot show tracking quality or processing speed.</p><div class="two-notes">'
+        for fig,alt,caption in [(21,'Boxes around a fire engine and the crowd in front of it','The large truck box overlaps several smaller person boxes. The crowd makes it difficult to see where one person ends and the next begins.'),(22,'Truck, person and handbag labels in a second road scene','The driver is visible through a small window. Compare the tight box around the driver with the large box around the vehicle.')]:
+            img='images/projects/detection-figure-'+str(fig)+'.jpg'
+            w,h=(642,480) if fig==21 else (636,473)
+            target=to+'/?page='+str(fig+20)+'#document'
+            html+=f'<figure><img src="@/{img}" width="{w}" height="{h}" loading="lazy" alt="{e(alt)}"><figcaption>{a(target,"Figure "+str(fig)+" · Report page "+str(fig+20),"line-link")}<p>{e(caption)}</p></figcaption></figure>'
+        html+='</div></div>'
+    if key=='work-sales-performance-dashboard':
+        html+='''<section class="sales-demo" aria-label="Sales data example"><div class="demo-head"><div><div class="kicker">Illustrative data</div><h3>May to June sales</h3></div>
+        <label hidden>Region <select><option value="all">All regions</option><option value="east">East</option><option value="west">West</option></select></label></div>
+        <table><thead><tr><th scope="col">Month</th><th scope="col">Orders</th><th scope="col">Avg. order</th><th scope="col">Revenue</th></tr></thead>
+        <tbody><tr><th scope="row">May</th><td>200</td><td>₹800</td><td>₹1,60,000</td></tr>
+        <tr><th scope="row">June</th><td>220</td><td>₹720</td><td>₹1,58,400</td></tr></tbody></table>
+        <p role="status">Across both regions, orders rose by 10% while sales fell by 1%.</p><p class="note">This example uses fictional orders to explain the dashboard calculation. Revenue equals orders multiplied by average order value.</p></section>'''
+    links=[(to,link)]
+    if 'learning-environment' in key:links.append(('web-development','Web development'))
+    elif to!='data-ai':links.append(('data-ai','Data analysis and AI'))
+    links.append(('projects/#applied','All applied projects'))
+    return wrap(html+related(links),'block rule')
+
+def service_examples(key):
+    if key=='writing':
+        items=[('articles/6c55b144732d','AI agents explained','An accessible technology article for business readers.'),('samples/unpaid-care-work-india','Unpaid care work in India','An economics review comparing two ways to value time.'),('samples/autonomous-vehicle-object-detection','Object detection for vehicles','A technical report with annotated figures and model comparisons.')]
+        return wrap(heading('Three ways I write about research','Selected writing','contact/?service=writing','Discuss a writing project')+'<div class="cols example-links">'+join(f'<div><h3>{a(u,t)}</h3><p>{sub}</p></div>' for u,t,sub in items)+'</div>','block rule')
+    if key=='web':
+        examples=[('projects/'+r['name'],repo_title(r)) for r in repos if r['name'] in ('mahesh-ganguly-portfolio','shinshutsu-innovations')]
+        return wrap(heading('One portfolio, two screen sizes','Responsive design')+'''<div class="layout-study"><div class="devices">
+        <img loading="lazy" width="1280" height="830" src="@/images/projects/site-desktop.jpg" alt="Desktop homepage with project and résumé links beside the portrait">
+        <img loading="lazy" width="390" height="844" src="@/images/projects/site-mobile.jpg" alt="Mobile homepage with work links above the portrait"></div>
+        <div><h3>Finding a work sample</h3><p>On a wide screen, visitors can open Projects or Articles from the main navigation. The portrait sits beside the introduction.</p><p>On a phone, the full navigation moves into a menu. The work and résumé links stay above the portrait so a visitor can open either without searching the menu.</p>'''+linkset(examples+[('projects/work-virtual-learning-environment','Virtual learning environment')])+'</div></div>','block rule')
+    if key=='data':
+        return wrap(heading('Explore the analysis','Project examples')+linkset([('projects/work-sales-performance-dashboard','Power BI sales dashboard'),('projects/work-real-time-object-detection','YOLOv5 object detection'),('projects/work-pm2-5-air-quality-forecasting','PM2.5 forecasting')]),'block rule')
+    return ''
+
+def sample_notes(r):
+    key=r['id']
+    if key not in SAMPLES:return '',''
+    head,first,second,other=SAMPLES[key]
+    note='<section class="sample-notes"><h2>'+e(head)+'</h2><p>'+e(first)+'</p><p>'+e(second)+'</p></section>'
+    see=next((s for s in d['samples'] if s['id']==other and s['published']),None)
+    links=[('samples/'+other,see['title'])] if see else []
+    if key=='autonomous-vehicle-object-detection':links.append(('projects/work-real-time-object-detection','Real-time detection project'))
+    links.append(('contact/?service=writing','Discuss a writing project'))
+    return note,related(links,'Continue reading')
+
 def page(route,title,body,desc='',image='images/soumi-ganguly.webp',schema=None):
     level=len(route.split('/')) if route else 0
     prefix='../'*level or './'
     url=domain+'/'+(route+'/' if route else '')
     desc=desc or pages.get(route,{}).get('desc') or title+' by Soumi Ganguly'
+    if route in META:title,desc=META[route]
     profile={'@type':'Person','@id':domain+'/#person','name':'Soumi Ganguly','jobTitle':'Technical Content Writer and Data Analyst','url':domain+'/','email':email,'image':domain+'/images/soumi-ganguly.webp','sameAs':list(links.values())[:4],'knowsLanguage':['English','Bengali','Hindi']}
-    structured={'@context':'https://schema.org','@graph':[profile,{'@type':'WebPage','name':title,'url':url,'description':desc,'about':{'@id':domain+'/#person'}}]+([schema] if schema else [])}
+    structured=graph(route,title,url,desc,image,profile,schema)
     meta=json.dumps(structured,ensure_ascii=False).replace('<','\\u003c')
     full=title+' | Soumi Ganguly' if 'Soumi Ganguly' not in title else title
     content=f'''<!doctype html>
@@ -198,6 +294,7 @@ def project_details():
         'EventbyVybe':'The front end of the EventbyVybe website.',
         'python_backend':'A collection of Python backend code.'}
     allcards=''
+    directory=[]
     for r in repos:
         key=r['name']
         if not re.fullmatch(r'[A-Za-z0-9_.-]+',key) or key in ('.','..'):continue
@@ -214,26 +311,33 @@ def project_details():
         if key=='mahesh-ganguly-portfolio':demo='https://maheshganguly.com/'
         if demo and safe_url(demo):actions+=a(demo,'Visit website','btn ghost')
         date=day(r.get('created_at'))
+        directory.append((slug,name))
         allcards+=card(slug,name,img,'GitHub · '+date,desc,tags[:4],r.get('language') or 'Other',key+' '+' '.join(r.get('topics') or []))
         info=taglist(tags)+f'<p class="stamp">Created {date}'+(' · Last push '+day(r['pushed_at']) if r.get('pushed_at') else '')+'</p>'
         body=detail('Projects','projects',name,desc,img,info,actions)
+        ref=REPO_LINKS.get(key)
+        if ref:
+            body+=wrap(related([ref,('data-ai','Data analysis and AI services')]),'block rule')
+        elif r.get('language') in ('HTML','JavaScript','TypeScript','CSS') or key in ('portfolio','shinshutsu-innovations','mahesh-ganguly-portfolio'):
+            body+=wrap(related([('web-development','How I design responsive websites'),('projects/work-virtual-learning-environment','Virtual learning environment')]),'block rule')
         page(slug,name,body,desc,img,{'@type':'SoftwareSourceCode','name':name,'codeRepository':r['html_url']})
     for r in d['projects']:
         body=detail('Projects','projects',r['name'],r['text'],r['image'],taglist(r['tech']),a('contact/?service=data' if 'Web' not in r['category'] else 'contact/?service=web','Discuss a similar project','btn'),r['category'])
-        page('projects/'+r['slug'],r['name'],body,r['text'],r['image'])
-    body=titlebar('Projects','Explore my public repositories and a selection of projects in machine learning, analytics and web development.','Portfolio','<div class="links">'+a('#github','GitHub repositories','line-link')+a('#applied','Applied projects','line-link')+'</div>')
+        directory.append(('projects/'+r['slug'],r['name']))
+        page('projects/'+r['slug'],r['name'],body+case_study(r['slug']),r['text'],r['image'],{'@type':'CreativeWork','name':r['name']})
+    body=titlebar('Projects','Explore my public repositories and a selection of projects in machine learning, analytics and web development.','Portfolio','<div class="links">'+a('#github','GitHub repositories','line-link')+a('#applied','Applied projects','line-link')+a('projects/work-real-time-object-detection','Real-time object detection','line-link')+a('projects/work-sales-performance-dashboard','Sales dashboard','line-link')+'</div>')
     body+=wrap('<div id="github">'+heading('GitHub repositories','Latest first',links['GitHub'],'GitHub profile')+collection('repositories',allcards,sorted({r.get('language') or 'Other' for r in repos}),limit=6)+'</div>')
     body+=wrap('<div id="applied">'+heading('Applied projects')+collection('projects',join(project_card(x) for x in d['projects']),sorted({x['category'] for x in d['projects']}))+'</div>','block rule')+faq('projects')
-    page('projects','Projects & GitHub repositories',body)
+    page('projects','Projects & GitHub repositories',body,schema=itemlist(directory))
 
 def detail(parent,route,title,desc,img,info,actions,label='GitHub project'):
     return wrap(f'''<div class="detail"><div>{a(route,'All '+parent.lower(),'line-link')}<div class="kicker">{e(label)}</div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p>{info}<div class="actions">{actions}</div></div>{pic(img,title,'detail-img',False)}</div>''')
 
 def publication_pages():
     body=titlebar('Articles & publications','My writing on AI, data science, technology and international affairs, including work co-authored with Mahesh Ganguly.','Writing archive','<div class="links">'+a(links['Medium'],'Medium profile','line-link')+a(links['Muck Rack'],'Muck Rack','line-link')+a('writing/#samples','Research samples','line-link')+'</div>')
-    body+=wrap(collection('publications',join(article_row(x) for x in articles),sorted({x['source'] for x in articles}),cl='stories',limit=10)+
+    body+=wrap('<nav class="topic-nav" aria-label="Featured articles"><b>Explore by topic</b>'+linkset([('articles/16034ed1469d','Small language models'),('articles/6c55b144732d','AI agents'),('articles/5447ed68efca','Synthetic data'),('articles/0d095ca062a2','India and BRICS')])+'</nav>'+collection('publications',join(article_row(x) for x in articles),sorted({x['source'] for x in articles}),cl='stories',limit=10)+
         '<p class="note">Related coverage · '+a('https://www.brics-info.org/3954688a93f0008a70bacf1e7efc9eaf/','BRICS Info','line-link')+'</p>')
-    page('articles','Articles & publications',body)
+    page('articles','Articles & publications',body,schema=itemlist([(artlink(x),x['title']) for x in articles]))
     for r in articles:
         rid=r.get('readerId')
         if rid not in docs:continue
@@ -241,7 +345,10 @@ def publication_pages():
         blocks=[]
         hero=r['image'].lstrip('/')
         seen=False
-        for el in doc['blocks']:
+        sections=[]
+        title=r['title']
+        if rid=='fce5c2d7e548' and title.endswith('…'):title=doc['blocks'][0]['text']
+        for bi,el in enumerate(doc['blocks']):
             t=el['text']
             if el['kind']=='image':
                 if '/_/stat?' in t or 'tracking' in t or not safe_url(t):continue
@@ -251,17 +358,41 @@ def publication_pages():
                 elif urlsplit(t).hostname in ('miro.medium.com','cdn-images-1.medium.com'):
                     blocks.append(f'<img class="optional" src="{e(t)}" loading="lazy" alt="{e(el.get("alt",""))}" referrerpolicy="no-referrer">')
                 continue
-            if 'originally published in' in t.lower() or t.startswith('Originally published at') or t.strip()==r['title']:continue
-            tag='h2' if el['kind']=='h2' else 'p'
-            blocks.append('<'+tag+'>'+e(t)+'</'+tag+'>')
+            if 'originally published in' in t.lower() or t.startswith('Originally published at') or ' '.join(t.split()) in (' '.join(title.split()),' '.join(r['title'].split())):continue
+            if ' '.join(t.lower().split()).rstrip(':')=='before you go' or t.lower().startswith('thank you for being a part of the'):
+                blocks.extend('<p>'+e(b['text'])+'</p>' for b in doc['blocks'][bi:] if b['text'].startswith('Disclosure:'))
+                break
+            if rid=='6c55b144732d' and bi==1:continue
+            is_heading=(el['kind']=='h2' and len(t)<160) or (rid=='6c55b144732d' and bi in (4,11,20,28,35,41))
+            if is_heading:
+                anchor='section-'+str(len(sections)+1)
+                sections.append(a('#'+anchor,e(t)))
+                blocks.append(f'<h2 id="{anchor}">{e(t)}</h2>')
+            else:blocks.append('<p>'+e(t)+'</p>')
         original=a(r['url'],'Read the original','line-link')
-        body=wrap(f'''<article class="reader">{a('articles','All articles','line-link')}<div class="kicker">{e(publisher(r))}</div><h1>{e(r['title'])}</h1>
-        <div class="byline">Soumi Ganguly · {day(r['date'])} · {max(1,round(len(' '.join(blocks).split())/210))} min read {original}</div>
-        <div class="prose">{join(blocks)}</div><div class="actions">{original}{a('articles','More articles','line-link')}</div></article>''')
-        schema={'@type':'Article','headline':r['title'],'datePublished':r['date'],'author':{'@id':domain+'/#person'},'isBasedOn':r['url']}
-        page('articles/'+rid,r['title'],body,'Read Soumi Ganguly’s article in '+publisher(r)+' about '+r['title'],hero,schema)
+        extra=''
+        if rid in LEADS:
+            q,answer=LEADS[rid]
+            extra=f'<section class="sample-notes"><h2>{e(q)}</h2><p>{e(answer)}</p></section>'
+        if len(sections)>1:
+            extra+='<details class="contents"><summary>In this article</summary><ol>'+join('<li>'+t+'</li>' for t in sections)+'</ol></details>'
+        search,summary,other=READING.get(rid,(title,r.get('excerpt') or title,None))
+        more=[]
+        if other in docs:more.append(('articles/'+other,READING[other][0]))
+        more.append(('writing','Technical writing samples and services'))
+        coauthor=r.get('coauthor') or ('Mahesh Ganguly' if rid=='0d095ca062a2' else '')
+        byline='Soumi Ganguly'+(' and '+coauthor if coauthor else '')
+        body=wrap(f'''<article class="reader">{a('articles','All articles','line-link')}<div class="kicker">{e(publisher(r))}</div><h1>{e(title)}</h1>
+        <div class="byline">{e(byline)} · {day(r['date'])} · {max(1,round(len(' '.join(blocks).split())/210))} min read {original}</div>
+        {extra}<div class="prose">{join(blocks)}</div><div class="actions">{original}{a('articles','All articles','line-link')}</div>{related(more,'Continue reading')}</article>''')
+        authors=[{'@id':domain+'/#person'}]
+        if coauthor:authors.append({'@type':'Person','name':coauthor})
+        schema={'@type':'Article','headline':title,'datePublished':r['date'],'author':authors,'isBasedOn':r['url'],'publisher':{'@id':domain+'/#person'}}
+        page('articles/'+rid,search,body,summary,hero,schema)
+
 def services_pages():
     body=titlebar('Services','I write technical content, analyse data and build digital tools. Explore the work involved in each service and the deliverables we can agree on.','Work with me')
+    body+=wrap('<nav class="topic-nav" aria-label="Choose a service"><b>Browse services</b>'+linkset([(v,names[v]) for v in slugs.values()])+'</nav>','service-menu')
     rows=''
     for k,r in services.items():
         u=slugs.get(k,'contact/?service='+quote(r['title']))
@@ -276,7 +407,13 @@ def services_pages():
         actions=a('contact/?service='+k,'Discuss a project','btn')
         if k=='writing':actions+=a('#samples','Writing samples','btn ghost')
         elif k in ('web','data','crm'):actions+=a('projects','View projects','btn ghost')
-        body=detail('Services','services',names[slug],info['intro'],r['image'],'',actions,'Services')
+        intro=info['intro']
+        if k=='writing':intro='I’m a freelance technical writer based in Howrah, India. I write software documentation, AI explainers and research reports for teams in India, the UK, the US and beyond. I also provide academic writing support and SEO content.'
+        if k=='web' and any(x['name']=='mahesh-ganguly-portfolio' for x in repos):
+            actions+=a('projects/mahesh-ganguly-portfolio','Mahesh Ganguly portfolio','line-link')
+        service_name={'writing':'Freelance technical writing','web':'Website development','data':'Data analysis & machine learning'}.get(k,names[slug])
+        body=detail('Services','services',service_name,intro,r['image'],'',actions,'Services')
+        body+=service_examples(k)
         if k=='writing':body+=sample_section()
         body+=wrap(heading('What’s included')+f'''<div class="cols"><div><h3>Scope</h3>{bullets(r['scope'])}</div><div><h3>Deliverables</h3>{bullets(r['results'])}</div><div><h3>Process</h3><p>{e(r['process'])}</p></div></div>'''+taglist(r['tools']),'block rule')
         if k in ('writing','data'):body+=research_links()
@@ -296,15 +433,16 @@ def research_links():
 def sample_section():
     samples=[r for r in d['samples'] if r['published']]
     for r in samples:
+        notes,next_read=sample_notes(r)
         info=f'''<div class="reader sample">{a('writing/#samples','All writing samples','line-link')}
         <div class="kicker">{e(r['category'])}</div><h1>{e(r['title'])}</h1><p class="lead">{e(r['text'])}</p>
         {taglist([t.strip() for t in r['tools'].split(',')])}
-        <div class="pdf-reader" data-file="{e(r['asset'].lstrip('/'))}">
+        {notes}<div class="pdf-reader" id="document" data-file="{e(r['asset'].lstrip('/'))}">
         <div class="pdf-controls"><button disabled class="prev">Previous</button><label>Page <input type="number" disabled value="1" min="1"> <span aria-live="polite">of {r['pages']}</span></label><button disabled class="next">Next</button></div>
         <div class="paper"><canvas role="img" aria-label="First page of {e(r['title'])}"></canvas></div>
         <p class="notice" role="status">Loading document…</p></div>
-        <p class="note">For an accessible text version, {a('contact','contact me','line-link')}.</p></div>'''
-        page('samples/'+r['id'],r['title'],wrap(info),r['text'],r['image'])
+        <p class="note">For an accessible text version, {a('contact','contact me','line-link')}.</p>{next_read}</div>'''
+        page('samples/'+r['id'],r['title'],wrap(info),r['text'],r['image'],{'@type':'CreativeWork','name':r['title'],'genre':r['category']})
     return wrap('<div id="samples">'+heading('Writing samples','Research & documentation')+collection('samples',join(sample_card(r) for r in samples),sorted({x['category'] for x in samples}))+'</div>','block rule')
 
 def profile_pages():

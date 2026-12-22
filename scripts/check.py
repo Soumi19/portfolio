@@ -45,3 +45,33 @@ assert len({a['url'] for a in feed})==len(feed)
 assert (base/'CNAME').read_text().strip()=='soumiganguly.com'
 assert len(list((base/'sample-assets').glob('*.pdf')))>=23
 print(f'PASS: {len(pages)} HTML routes, {len(refs)} links and resources, 2 sitemaps and article feed')
+
+# Inspect the generated sitemap, not legacy files retained for old inbound links.
+import re
+origin='https://soumiganguly.com/'
+locations=[n.text for n in ET.parse(base/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+assert len(set(locations))==len(locations)
+assert all(u in locations for u in (origin,origin+'writing/',origin+'articles/',origin+'projects/'))
+for url in locations:
+    assert url.startswith(origin) and url.endswith('/'),url
+    file=base/unquote(url[len(origin):])/'index.html'
+    page=file.read_text(encoding='utf-8')
+    assert page.count('<link rel="canonical"')==1 and f'<link rel="canonical" href="{url}">' in page,url
+    assert len(re.findall(r'<title>[^<]+</title>',page))==1,url
+    assert len(re.findall(r'<meta name="description" content="[^"]+">',page))==1,url
+    nodes=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',page,re.S)[1])['@graph']
+    record=next(node for node in nodes if node.get('@id')==url+'#page')
+    assert record['url']==url and record['description'],url
+    if url!=origin:
+        crumb=next(node for node in nodes if node['@type']=='BreadcrumbList')
+        assert crumb['itemListElement'][-1]['item']==url,url
+    if record.get('mainEntity'):
+        assert record['mainEntity']['@id'] in {n.get('@id') for n in nodes},url
+    if url.startswith(origin+'samples/'):
+        assert 'sample-notes' in page,url
+    if url.startswith(origin+'projects/work-') and 'GitHub project' not in page:
+        assert 'case-note' in page,url
+    for node in nodes:
+        if node['@type']=='ItemList':
+            assert all(x['url'] in locations for x in node['itemListElement'] if x['url'].startswith(origin)),url
+print(f'PASS: canonical links, metadata and structured data on {len(locations)} sitemap pages')
